@@ -1,0 +1,6 @@
+{
+  "name": "InvestigationGame.Runtime",
+  "rootNamespace": "InvestigationGame",
+  "references": ["Unity.InputSystem", "UnityEngine.UI"],
+  "autoReferenced": true
+}

@@ -1,0 +1,7 @@
+{
+  "name": "InvestigationGame.PlayModeTests",
+  "rootNamespace": "InvestigationGame.Tests",
+  "references": ["InvestigationGame.Runtime", "Unity.InputSystem", "UnityEngine.UI"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

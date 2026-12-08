@@ -1,0 +1,8 @@
+{
+  "name": "InvestigationGame.EditModeTests",
+  "rootNamespace": "InvestigationGame.Tests",
+  "references": ["InvestigationGame.Runtime", "InvestigationGame.Editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

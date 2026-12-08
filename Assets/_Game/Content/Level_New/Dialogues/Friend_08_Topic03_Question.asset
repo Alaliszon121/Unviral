@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
+  m_Name: Friend_08_Topic03_Question
+  m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
+  speaker: Friend
+  text: Example dialogue content 3
+  voice: {fileID: 0}
+  advanceMode: 0
+  noVoiceDelay: 2
+  requiredClues: []
+  fallback: {fileID: 0}
+  next: {fileID: 0}
+  choices:
+  - label: Accurate answer
+    requiredClues: []
+    next: {fileID: 11400000, guid: 86a68899153644c4d97f8002ea916ffe, type: 2}
+    recordsDecision: 1
+    topicId: topic_3
+    choiceId: accurate
+    accuracy: 1
+  - label: Inaccurate answer
+    requiredClues: []
+    next: {fileID: 11400000, guid: 4be7fb02287a9ab41972d75a25ab1991, type: 2}
+    recordsDecision: 1
+    topicId: topic_3
+    choiceId: inaccurate
+    accuracy: 2
+  - label: Uncertain answer
+    requiredClues: []
+    next: {fileID: 11400000, guid: b06eb4a0502d4074daab9b2e6213905f, type: 2}
+    recordsDecision: 1
+    topicId: topic_3
+    choiceId: uncertain
+    accuracy: 0

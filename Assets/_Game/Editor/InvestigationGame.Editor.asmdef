@@ -1,0 +1,7 @@
+{
+  "name": "InvestigationGame.Editor",
+  "rootNamespace": "InvestigationGame.Editor",
+  "references": ["InvestigationGame.Runtime", "Unity.InputSystem", "UnityEngine.UI"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
