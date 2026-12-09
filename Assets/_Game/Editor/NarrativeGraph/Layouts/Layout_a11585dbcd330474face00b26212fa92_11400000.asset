@@ -15,4 +15,10 @@ MonoBehaviour:
   root: {fileID: 11400000, guid: a11585dbcd330474face00b26212fa92, type: 2}
   entries:
   - node: {fileID: 11400000, guid: a11585dbcd330474face00b26212fa92, type: 2}
-    position: {x: 0, y: 0}
+    position: {x: -10.271084, y: 32.68072}
+  - node: {fileID: 0}
+    position: {x: 340, y: 0}
+  - node: {fileID: 11400000, guid: 805c872e2b299bb478e97fefd1f36a76, type: 2}
+    position: {x: 340, y: 1.1573913}
+  - node: {fileID: 11400000, guid: 8314e80c7cb96e24cba3844fd912b8dd, type: 2}
+    position: {x: 680, y: 0}

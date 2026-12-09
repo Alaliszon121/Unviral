@@ -24,6 +24,13 @@ MonoBehaviour:
   - label: 2
     requiredClues:
     - {fileID: 11400000, guid: f5aa8f48920cad148bdbb4f47bdf8f2c, type: 2}
+    next: {fileID: 11400000, guid: 805c872e2b299bb478e97fefd1f36a76, type: 2}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0
+  - label: ok
+    requiredClues: []
     next: {fileID: 0}
     recordsDecision: 0
     topicId: 
