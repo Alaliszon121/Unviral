@@ -31,6 +31,12 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/_Game/Content/Level_PlasticFood/Scenes/CrimeScene.unity
     m_guid: b9ddc260e6e23db4aafbc71410911454
+  - m_enabled: 1
+    m_path: Assets/_Game/Content/Beatka/Scenes/Apartment.unity
+    m_guid: 31ce52ae05ba1f94c87df19d5e0dfd32
+  - m_enabled: 1
+    m_path: Assets/_Game/Content/Beatka/Scenes/CrimeScene.unity
+    m_guid: ff3f99fdf138983429f145926c3a9cda
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

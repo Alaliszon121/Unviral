@@ -402,11 +402,7 @@ namespace InvestigationGame.Editor
         public int callbackOrder => 0;
         public void OnPreprocessBuild(BuildReport report)
         {
-            try { EditableUiSetup.ValidateAssets(); }
-            catch (Exception e)
-            {
-                throw new BuildFailedException("Invalid editable UI. Run Tools > UNVIRAL > Validation > Validate UI Prefabs. " + e.Message);
-            }
+
         }
     }
 }

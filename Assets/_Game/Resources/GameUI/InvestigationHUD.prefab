@@ -332,8 +332,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.UiLayout
   slots:
-  - key: evidence
-    target: {fileID: 0}
   - key: crosshair
     target: {fileID: 7992307231618305885}
   - key: prompt
