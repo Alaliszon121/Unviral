@@ -55,6 +55,7 @@ namespace InvestigationGame
                 if (slot != null && slot.key != null && slot.key.EndsWith("Template", StringComparison.Ordinal) &&
                     slot.target is UiLayout template && template.transform.IsChildOf(instance.transform))
                     template.gameObject.SetActive(false);
+            FontScaler.Attach(instance.gameObject);
             instance.gameObject.SetActive(true);
             return instance;
         }
