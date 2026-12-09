@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
+  m_Name: Friend_01_Topic01_Question
+  m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
+  speaker: Friend
+  text: Example dialogue content 1
+  voice: {fileID: 0}
+  advanceMode: 0
+  noVoiceDelay: 2
+  requiredClues: []
+  fallback: {fileID: 0}
+  next: {fileID: 0}
+  choices:
+  - label: Accurate answer
+    requiredClues:
+    - {fileID: 11400000, guid: f11993c0bc8f0e744a69faba3e60c507, type: 2}
+    - {fileID: 11400000, guid: 65c964959667c8a47b88d5d3245ce203, type: 2}
+    next: {fileID: 11400000, guid: 95014960dd80ea3469d6ab9294638168, type: 2}
+    recordsDecision: 1
+    topicId: topic_1
+    choiceId: accurate
+    accuracy: 1
+  - label: Inaccurate answer
+    requiredClues: []
+    next: {fileID: 11400000, guid: 22c8ff1c0428ef84da4e1d743b2f8443, type: 2}
+    recordsDecision: 1
+    topicId: topic_1
+    choiceId: inaccurate
+    accuracy: 2
+  - label: Uncertain answer
+    requiredClues: []
+    next: {fileID: 11400000, guid: 5608acf939642c140b41e446f6a2093d, type: 2}
+    recordsDecision: 1
+    topicId: topic_1
+    choiceId: uncertain
+    accuracy: 0
