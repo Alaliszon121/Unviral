@@ -15,7 +15,7 @@ namespace InvestigationGame
         private Text _prompt;
         private GameObject _crosshair;
         private Text _feedback;
-        private Text _evidence;
+        private Slider _evidenceSlider;
         private GameObject _inspectionHint;
         private bool _inspecting;
         private RectTransform _inventory;
@@ -27,7 +27,7 @@ namespace InvestigationGame
             _session = session ?? throw new ArgumentNullException(nameof(session));
             _layout = UiLayout.Spawn(transform, layoutPrefab, "InvestigationHUD");
             _canvas = _layout.gameObject;
-            _evidence = _layout.Get<Text>("evidence");
+            _evidenceSlider = _layout.Get<Slider>("evidence_slider");
             _crosshair = _layout.Get<GameObject>("crosshair");
             _prompt = _layout.Get<Text>("prompt");
             _feedback = _layout.Get<Text>("feedback");
@@ -54,11 +54,9 @@ namespace InvestigationGame
 
         private void RefreshEvidence()
         {
-            _evidence.text = _layout.Message("evidence")
-                .Replace("{count}", _session.QualifiedClueCount.ToString())
-                .Replace("{minimum}", _session.MinimumClues.ToString()) + "\n" +
-                _layout.Message(_session.CanLeaveInvestigation ? "exitReady" : "exitLocked") + "\n" +
-                _layout.Message(_inspecting ? "close" : "pause");
+            _evidenceSlider.value = _session.MinimumClues > 0
+                ? Mathf.Clamp01((float)_session.QualifiedClueCount / _session.MinimumClues)
+                : 1f;
         }
 
         private void AddItem(ItemDefinition item)
