@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 875bb2459eb04efaa4a394fd9e30e51f, type: 3}
+  m_Name: Layout_280cc21d9d3d9904e98bb26ed1137b63_11400000
+  m_EditorClassIdentifier: InvestigationGame.Editor::InvestigationGame.Editor.NarrativeGraphLayout
+  root: {fileID: 11400000, guid: 280cc21d9d3d9904e98bb26ed1137b63, type: 2}
+  entries:
+  - node: {fileID: 11400000, guid: 280cc21d9d3d9904e98bb26ed1137b63, type: 2}
+    position: {x: 0, y: 0}
+  - node: {fileID: 11400000, guid: 3d7548b885613874cb6f6b83df38c675, type: 2}
+    position: {x: 375, y: 0}
+  - node: {fileID: 11400000, guid: 83a9c311a8fa49a40857aa39a4add2a1, type: 2}
+    position: {x: 750, y: 0}
+  - node: {fileID: 11400000, guid: 026e636b3c05c344198866d7df5370a3, type: 2}
+    position: {x: 750, y: 198}
+  - node: {fileID: 11400000, guid: 9e9d534799b3d30409d8eb36419525e8, type: 2}
+    position: {x: 750, y: 396}
+  - node: {fileID: 11400000, guid: 77c50782951f03b4f95e5459869cf337, type: 2}
+    position: {x: 1125, y: 0}
+  - node: {fileID: 11400000, guid: 25d1b067f3c4c8941a8cf63247c5f424, type: 2}
+    position: {x: 1500, y: 0}
+  - node: {fileID: 11400000, guid: d7ac9675dde06b54c8b3f147b8d2b3c3, type: 2}
+    position: {x: 1500, y: 276}
+  - node: {fileID: 11400000, guid: 599f5038cc91bff4583fdf4e1d2bffd3, type: 2}
+    position: {x: 1500, y: 474}
+  - node: {fileID: 11400000, guid: 86a68899153644c4d97f8002ea916ffe, type: 2}
+    position: {x: 1875, y: 0}
+  - node: {fileID: 11400000, guid: 4be7fb02287a9ab41972d75a25ab1991, type: 2}
+    position: {x: 1875, y: 198}
+  - node: {fileID: 11400000, guid: b06eb4a0502d4074daab9b2e6213905f, type: 2}
+    position: {x: 1875, y: 396}
+  - node: {fileID: 11400000, guid: 191569330643af14db374eca1b25a1ff, type: 2}
+    position: {x: 2250, y: 0}
