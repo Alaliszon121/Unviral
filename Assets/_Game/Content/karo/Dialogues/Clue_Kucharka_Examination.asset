@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
+  m_Name: Clue_Kucharka_Examination
+  m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
+  speaker: Investigator
+  text: 1
+  voice: {fileID: 0}
+  advanceMode: 0
+  noVoiceDelay: 2
+  requiredClues: []
+  fallback: {fileID: 0}
+  next: {fileID: 0}
+  choices:
+  - label: 2
+    requiredClues: []
+    next: {fileID: 11400000, guid: af5762bc0bfc6cb4aaf06f80c886337f, type: 2}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0
+  - label: 3
+    requiredClues:
+    - {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
+    - {fileID: 0}
+    next: {fileID: 11400000, guid: 9a7e1c5289e12b44498413ba1a90c140, type: 2}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0
