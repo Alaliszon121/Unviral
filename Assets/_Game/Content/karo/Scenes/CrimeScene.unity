@@ -699,6 +699,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -505326441548349514, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
+      propertyPath: clue
+      value: 
+      objectReference: {fileID: 11400000, guid: c78d55c9bdba2a94ebf01bae388977bb, type: 2}
     - target: {fileID: 5677238252933850346, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.74254

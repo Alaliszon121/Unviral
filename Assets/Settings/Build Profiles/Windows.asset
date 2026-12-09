@@ -37,6 +37,12 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/_Game/Content/Beatka/Scenes/CrimeScene.unity
     m_guid: ff3f99fdf138983429f145926c3a9cda
+  - m_enabled: 1
+    m_path: Assets/_Game/Content/karo/Scenes/CrimeScene.unity
+    m_guid: 76d81d4d8fd277d47814f67d77dba313
+  - m_enabled: 1
+    m_path: Assets/_Game/Content/karo/Scenes/Apartment.unity
+    m_guid: 8553223832c7bee4583de561951f87f6
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
