@@ -20,6 +20,8 @@ namespace InvestigationGame
         private bool _inspecting;
         private RectTransform _inventory;
         private GameObject _pause;
+        private GameObject _settings;
+        private Text _fontSizeLabel;
         private float _feedbackUntil;
 
         public void Initialize(LevelSession session, Action resume, Action abort)
@@ -40,13 +42,47 @@ namespace InvestigationGame
 
             _prompt.text = "";
             _feedback.text = "";
+            InitializeSettings();
             _pause.SetActive(false);
+            _settings.SetActive(false);
             _session.ClueDiscovered += OnClue;
             _session.ItemCollected += OnItem;
             RefreshEvidence();
             foreach (var item in _session.CollectedItems)
                 AddItem(item);
             SetVisible(false);
+        }
+
+        private void InitializeSettings()
+        {
+            _settings = _layout.Get<GameObject>("settingsPanel");
+            _fontSizeLabel = _layout.Get<Text>("fontSizeLabel");
+            _layout.Get<Button>("settings").onClick.AddListener(() => ShowSettings(true));
+            _layout.Get<Button>("settingsBack").onClick.AddListener(() => ShowSettings(false));
+
+            var slider = _layout.Get<Slider>("fontSizeSlider");
+            slider.minValue = 0;
+            slider.maxValue = 2;
+            slider.wholeNumbers = true;
+            slider.SetValueWithoutNotify(FontScaler.SizeIndex);
+            slider.onValueChanged.AddListener(value =>
+            {
+                FontScaler.SizeIndex = Mathf.RoundToInt(value);
+                RefreshFontSizeLabel();
+            });
+            RefreshFontSizeLabel();
+        }
+
+        private void RefreshFontSizeLabel()
+        {
+            string size = FontScaler.SizeIndex switch { 0 => "Small", 2 => "Large", _ => "Medium" };
+            _fontSizeLabel.text = "Font size: " + size;
+        }
+
+        private void ShowSettings(bool visible)
+        {
+            _settings.SetActive(visible);
+            _pause.SetActive(!visible);
         }
 
         private void OnClue(ClueDefinition _) => RefreshEvidence();
@@ -100,6 +136,7 @@ namespace InvestigationGame
 
         public void SetPaused(bool paused)
         {
+            _settings.SetActive(false);
             _pause.SetActive(paused);
             SetExplorationOverlay(!paused);
         }

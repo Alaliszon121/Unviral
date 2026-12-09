@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2be907c9682ab9e4e9b233bc08ef78a0, type: 3}
+  m_Name: Ending_02_Accurate
+  m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.EndingDefinition
+  title: Accurate ending
+  narration: {fileID: 11400000, guid: 209b203c4c349b240a87297cb2842238, type: 2}
+  requiredClues:
+  - {fileID: 11400000, guid: ba69641271db34243b5be079c14f48b9, type: 2}
+  - {fileID: 11400000, guid: f2855b6c369c01e48857910583ffafc6, type: 2}
+  - {fileID: 11400000, guid: e7916fb7b4df74646b7cde8d6ebad318, type: 2}
+  forbiddenClues: []
+  requiredDecisions:
+  - topicId: topic_1
+    accuracy: 1
+    choiceId: 
+  - topicId: topic_2
+    accuracy: 1
+    choiceId: 
+  - topicId: topic_3
+    accuracy: 1
+    choiceId: 

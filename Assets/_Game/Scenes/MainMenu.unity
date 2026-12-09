@@ -248,6 +248,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 777cad120c24cf94fbe29c4a946e2566, type: 2}
   - {fileID: 11400000, guid: 7735da6d5bc0a1f488d4ebc5bb86577c, type: 2}
   - {fileID: 11400000, guid: ceb5fcf20367c1f4ca8b9ef15912b16d, type: 2}
+  - {fileID: 11400000, guid: 28566d53290c07844af55d33215faeca, type: 2}
   input: {fileID: 1241994778}
   fade: {fileID: 1241994777}
 --- !u!114 &1241994777
