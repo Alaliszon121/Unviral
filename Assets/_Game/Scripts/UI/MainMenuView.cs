@@ -13,6 +13,7 @@ namespace InvestigationGame
         [Tooltip("Optional scene-specific layout; defaults to the shared MainMenu prefab.")]
         [SerializeField] private UiLayout layoutPrefab;
         private readonly List<Button> _buttons = new();
+        private readonly List<(Text label, LevelDefinition level)> _caseLabels = new();
         private UiLayout _layout;
         private Text _status;
         private Toggle _teacherMode;
@@ -38,7 +39,7 @@ namespace InvestigationGame
             if (_teacherMode != null)
             {
                 _teacherMode.SetIsOnWithoutNotify(TeacherClueBanner.ShowHints);
-                _teacherMode.onValueChanged.AddListener(value => { if (!menu.IsBusy) TeacherClueBanner.ShowHints = value; });
+                _teacherMode.onValueChanged.AddListener(OnTeacherModeChanged);
             }
             else
             {
@@ -51,14 +52,36 @@ namespace InvestigationGame
                 if (level == null) continue;
                 LevelDefinition selected = level;
                 var row = _layout.SpawnRow("caseTemplate", list);
-                row.Get<Text>("label").text = selected.DisplayName;
+                _caseLabels.Add((row.Get<Text>("label"), selected));
+                
                 var button = row.Get<Button>("button");
+                var fit = button.gameObject.AddComponent<VerticalLayoutGroup>();
+                fit.padding = new RectOffset(10, 10, 4, 4);
+                fit.childControlWidth = true;
+                fit.childForceExpandWidth = true;
                 button.onClick.AddListener(() => menu.TryStartLevel(selected));
                 _buttons.Add(button);
             }
+            RefreshCaseLabels();
             _buttons.Add(quit);
             menu.Changed += Refresh;
             Refresh();
+        }
+
+        private void OnTeacherModeChanged(bool isOn)
+        {
+            if (menu.IsBusy) return;
+            TeacherClueBanner.ShowHints = isOn;
+            RefreshCaseLabels();
+        }
+
+        private void RefreshCaseLabels()
+        {
+            foreach (var (label, level) in _caseLabels)
+            {
+                bool useTeacherText = TeacherClueBanner.ShowHints && !string.IsNullOrWhiteSpace(level.TeacherDescription);
+                label.text = useTeacherText ? (level.DisplayName + "\n" + level.TeacherDescription) : level.DisplayName;
+            }
         }
 
         private void Refresh()
