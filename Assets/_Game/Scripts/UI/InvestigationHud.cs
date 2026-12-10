@@ -23,6 +23,7 @@ namespace InvestigationGame
         private GameObject _settings;
         private Text _fontSizeLabel;
         private Text _fontColorLabel;
+        private Text _fontFontLabel;
         private float _feedbackUntil;
 
         public void Initialize(LevelSession session, Action resume, Action abort)
@@ -61,14 +62,14 @@ namespace InvestigationGame
             _layout.Get<Button>("settings").onClick.AddListener(() => ShowSettings(true));
             _layout.Get<Button>("settingsBack").onClick.AddListener(() => ShowSettings(false));
 
-            var sliderFont = _layout.Get<Slider>("fontSizeSlider");
-            sliderFont.minValue = 0;
-            sliderFont.maxValue = 2;
-            sliderFont.wholeNumbers = true;
-            sliderFont.SetValueWithoutNotify(FontScaler.SizeIndex);
-            sliderFont.onValueChanged.AddListener(value =>
+            var sliderFontSize = _layout.Get<Slider>("fontSizeSlider");
+            sliderFontSize.minValue = 0.8f;
+            sliderFontSize.maxValue = 1.2f;
+            sliderFontSize.wholeNumbers = false;
+            sliderFontSize.SetValueWithoutNotify(FontScaler.SizeIndex);
+            sliderFontSize.onValueChanged.AddListener(value =>
             {
-                FontScaler.SizeIndex = Mathf.RoundToInt(value);
+                FontScaler.SizeIndex = (value);
                 RefreshFontSizeLabel();
             });
             RefreshFontSizeLabel();
@@ -76,27 +77,45 @@ namespace InvestigationGame
             _fontColorLabel = _layout.Get<Text>("fontColorLabel");
             
             var sliderColor = _layout.Get<Slider>("fontColorSlider");
-            sliderColor.minValue = 0;
-            sliderColor.maxValue = 2;
-            sliderColor.wholeNumbers = true;
-            sliderColor.SetValueWithoutNotify(FontScaler.ColorIndex);
+            sliderColor.minValue = 0.1f;
+            sliderColor.maxValue = 1.0f;
+            sliderColor.wholeNumbers = false;
+            sliderColor.SetValueWithoutNotify(FontScaler.ContrastIndex);
             sliderColor.onValueChanged.AddListener(value =>
             {
-                FontScaler.ColorIndex = Mathf.RoundToInt(value);
+                FontScaler.ContrastIndex = value;
                 RefreshFontColorLabel();
             });
-            RefreshFontColorLabel();
+            RefreshFontColorLabel(); 
+            
+            _fontFontLabel = _layout.Get<Text>("fontFontLabel");
+            
+            var sliderFont = _layout.Get<Slider>("fontFontSlider");
+            sliderFont.minValue = 0;
+            sliderFont.maxValue = 1;
+            sliderFont.wholeNumbers = true;
+            sliderFont.SetValueWithoutNotify(FontScaler.FontIndex);
+            sliderFont.onValueChanged.AddListener(value =>
+            {
+                FontScaler.FontIndex = Mathf.RoundToInt(value);
+                RefreshFontFontLabel();
+            });
+            RefreshFontFontLabel();
         }
 
         private void RefreshFontSizeLabel()
         {
-            string size = FontScaler.SizeIndex switch { 0 => "Small", 2 => "Large", _ => "Medium" };
-            _fontSizeLabel.text = "Font size: " + size;
+            _fontSizeLabel.text = "Rozmiar czcionki: ";
         }
         private void RefreshFontColorLabel()
         {
-            string size = FontScaler.ColorIndex switch { 0 => "Dark", 2 => "Light", _ => "Gray" };
-            _fontColorLabel.text = "Font color: " + size;
+            _fontColorLabel.text = "Kontrast czcionki: ";
+        }
+        
+        private void RefreshFontFontLabel()
+        {
+            string fontType = FontScaler.FontIndex switch { 0 => "Domyślna", _ => "Dyslektyczna"};
+            _fontFontLabel.text = "Typ czcionki: " + fontType;
         }
 
         private void ShowSettings(bool visible)

@@ -58,8 +58,12 @@ namespace InvestigationGame
 
             Vector2 move = _input.FindGameplayAction("Move")?.ReadValue<Vector2>() ?? Vector2.zero;
             move = Vector2.ClampMagnitude(move, 1f);
-            Vector3 horizontal = (transform.right * move.x + transform.forward * move.y) * movementSpeed;
 
+            float localMovementSpeed = ((_input.FindGameplayAction("Sprint")?.IsPressed()) == true) ? 
+                (movementSpeed * 1.5f) : movementSpeed;
+            
+            Vector3 horizontal = (transform.right * move.x + transform.forward * move.y) * localMovementSpeed;
+            
             if (_controller.isGrounded && _verticalSpeed <= 0f)
             {
                 if (_input.FindGameplayAction("Jump")?.WasPressedThisFrame() == true)

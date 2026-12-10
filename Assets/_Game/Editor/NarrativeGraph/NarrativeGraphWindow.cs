@@ -504,7 +504,7 @@ namespace InvestigationGame.Editor
             var node = selected;
             using var data = new SerializedObject(node);
             data.Update();
-            foreach (var name in new[] { "speaker", "text", "voice", "advanceMode", "noVoiceDelay", "requiredClues", "fallback", "next" })
+            foreach (var name in new[] { "speaker", "avatar", "text", "voice", "advanceMode", "noVoiceDelay", "requiredClues", "fallback", "next" })
                 EditorGUILayout.PropertyField(data.FindProperty(name), true);
             EditorGUILayout.Space();
             EditorGUILayout.LabelField("Answers", EditorStyles.boldLabel);
