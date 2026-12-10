@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Friend_02_Topic01_Accurate
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
+  avatar: {fileID: 9204580658708987155, guid: 890b5aec6c6ac7a4a90f123fe47b1cb4, type: 3}
   text: Co? Ale jak to?
   voice: {fileID: 0}
   advanceMode: 0

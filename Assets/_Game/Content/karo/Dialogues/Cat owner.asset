@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Cat owner
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Uczennica
+  avatar: {fileID: 6676639406165452574, guid: 75b659832f4685b4f95dde6a0a258bc6, type: 3}
   text: "Tak! Szukam go ju\u017C tydzie\u0144! Widzia\u0142e\u015B go mo\u017Ce?"
   voice: {fileID: 0}
   advanceMode: 0

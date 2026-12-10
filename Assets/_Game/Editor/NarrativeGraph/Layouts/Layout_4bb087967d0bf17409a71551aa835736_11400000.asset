@@ -15,4 +15,4 @@ MonoBehaviour:
   root: {fileID: 11400000, guid: 4bb087967d0bf17409a71551aa835736, type: 2}
   entries:
   - node: {fileID: 11400000, guid: 4bb087967d0bf17409a71551aa835736, type: 2}
-    position: {x: 0, y: 0}
+    position: {x: 0.8695651, y: -0.8695651}

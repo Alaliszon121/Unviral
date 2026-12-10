@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Cat Hunger
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Uczennica
+  avatar: {fileID: 1193599108638961286, guid: 8e0855d4d05c7b24dae527dc404b4341, type: 3}
   text: "Och... Biedny Rudek. Min\u0119\u0142o tyle czasu, pewnie od dawna nic nie jad\u0142..."
   voice: {fileID: 0}
   advanceMode: 0

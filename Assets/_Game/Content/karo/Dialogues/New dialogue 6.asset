@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: New dialogue 6
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
+  avatar: {fileID: 9204580658708987155, guid: 890b5aec6c6ac7a4a90f123fe47b1cb4, type: 3}
   text: "Hm, no, nie zaszkodzi. Ale i tak przez jaki\u015B czas b\u0119d\u0119 omija\u0107 sto\u0142\xF3wk\u0119. "
   voice: {fileID: 0}
   advanceMode: 0

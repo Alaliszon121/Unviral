@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Friend_05_Topic02_Question
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
+  avatar: {fileID: -1896072192621890745, guid: f0b480bb2bb9f894d85ae5a77d19b345, type: 3}
   text: "Obaj widzieli\u015Bmy to nagranie."
   voice: {fileID: 0}
   advanceMode: 0
@@ -35,7 +36,7 @@ MonoBehaviour:
     topicId: ending_inaccurate
     choiceId: ending_inaccurate
     accuracy: 2
-  - label: To nagranie jest prawdzie, ale wyrwane z kontekstu.
+  - label: To nagranie jest prawdziwe, ale wyrwane z kontekstu.
     requiredClues:
     - {fileID: 11400000, guid: c78d55c9bdba2a94ebf01bae388977bb, type: 2}
     - {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
