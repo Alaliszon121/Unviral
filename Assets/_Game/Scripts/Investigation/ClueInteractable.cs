@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 
 namespace InvestigationGame
 {
@@ -50,19 +51,17 @@ namespace InvestigationGame
                 context.Notify("This evidence has no clue definition.");
                 return false;
             }
-
-            if (!context.Session.HasClue(clue))
+        
+            GameObject Player = GameObject.FindWithTag("Player");
+            if (Player != null)
             {
-                GameObject Player = GameObject.FindWithTag("Player");
-                if (Player != null)
+                AudioSource audioSource = Player.GetComponent<AudioSource>();
+                if (audioSource != null && AudioClueCollect  != null)
                 {
-                    AudioSource audioSource = Player.GetComponent<AudioSource>();
-                    if (audioSource != null && AudioClueCollect  != null)
-                    {
-                        AudioSource.PlayClipAtPoint(AudioClueCollect, WorldVisual.position, 1);
-                    }
+                    AudioSource.PlayClipAtPoint(AudioClueCollect, WorldVisual.position, 1);
                 }
             }
+        
             return context.Inspect(this, inspectionText);
         }
     }
