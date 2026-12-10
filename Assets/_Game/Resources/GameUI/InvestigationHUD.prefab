@@ -3681,9 +3681,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2533129948980918655, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Text
-      value: 'Back
-
-'
+      value: "Powr\xF3t"
       objectReference: {fileID: 0}
     - target: {fileID: 6199137703107794855, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Name
