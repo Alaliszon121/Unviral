@@ -92,13 +92,23 @@ namespace InvestigationGame
 
         private void Update()
         {
-            if (!_ready || _busy || Error != null ||
-                cinematics.Playback.State != VideoPlaybackState.Finished)
+            if (!_ready || _busy || Error != null)
+                return;
+            VideoPlaybackState video = cinematics.Playback.State;
+            // A broken end video must not block the return to the menu.
+            if (Phase == LevelPhase.EndVideo && video == VideoPlaybackState.Unavailable)
+            {
+                TryCompleteEndVideo();
+                return;
+            }
+            if (video != VideoPlaybackState.Finished)
                 return;
             if (Phase == LevelPhase.IntroVideo)
                 TryCompleteIntro();
             else if (Phase == LevelPhase.OutroVideo)
                 TryCompleteOutro();
+            else if (Phase == LevelPhase.EndVideo)
+                TryCompleteEndVideo();
         }
 
         public bool TryCompleteIntro()
@@ -155,6 +165,20 @@ namespace InvestigationGame
         public bool TryCompleteConsequences()
         {
             if (!CanAccept(LevelPhase.Consequences) || dialogue.IsRunning)
+                return false;
+            if (level.EndVideo == null)
+            {
+                Begin(LevelPhase.Completed, ReturnToMenu());
+                return true;
+            }
+            cinematics.Open(level.EndVideo, false, level.OutroFallbackArt);
+            SetPhase(LevelPhase.EndVideo);
+            return true;
+        }
+
+        public bool TryCompleteEndVideo()
+        {
+            if (!CanAccept(LevelPhase.EndVideo))
                 return false;
             Begin(LevelPhase.Completed, ReturnToMenu());
             return true;
@@ -346,7 +370,7 @@ namespace InvestigationGame
                 {
                     LevelPhase.Investigation => InputMode.Exploration,
                     LevelPhase.Conversation or LevelPhase.Consequences => InputMode.Dialogue,
-                    LevelPhase.IntroVideo or LevelPhase.OutroVideo
+                    LevelPhase.IntroVideo or LevelPhase.OutroVideo or LevelPhase.EndVideo
                         => InputMode.Cinematic,
                     _ => InputMode.Disabled
                 };

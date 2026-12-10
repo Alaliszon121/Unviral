@@ -68,6 +68,7 @@ namespace InvestigationGame.Editor
             serializedObject.Update();
             EditorGUILayout.PropertyField(serializedObject.FindProperty("introVideo"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("outroVideo"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("endVideo"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("introFallbackArt"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("outroFallbackArt"));
             EditorGUILayout.HelpBox("Assign a still image if a clip is missing or still being prepared. Clear the clip to use the still instead.", MessageType.Info);

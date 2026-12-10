@@ -18,9 +18,10 @@ MonoBehaviour:
   minimumClues: 1
   introVideo: {fileID: 32900000, guid: f2ceda44d0dd9ad47a3a45511130b307, type: 3}
   outroVideo: {fileID: 32900000, guid: f2ceda44d0dd9ad47a3a45511130b307, type: 3}
+  endVideo: {fileID: 32900000, guid: 198a30d77ba2ce244a633124b6f1449a, type: 3}
   introFallbackArt: {fileID: 0}
   outroFallbackArt: {fileID: 0}
-  teacherDescription: Pomocny tekst dla nauczyciela.
+  teacherDescription: Poziom przeznaczony dla dzieci w klasach IV-VI.
   friendConversation: {fileID: 11400000, guid: feda152eb9f77c145bbf20011495057f, type: 2}
   fallbackFriendSpeaker: Friend
   fallbackFriendText: What did you discover?
