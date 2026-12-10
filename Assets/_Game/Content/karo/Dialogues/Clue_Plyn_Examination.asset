@@ -12,12 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Clue_Plyn_Examination
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Investigator
-  text: 1
+  speaker: Badacz
+  text: "Hm, to jaki\u015B \u015Brodek do dezynfekcji."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
-  choices: []
+  choices:
+  - label: "Wygl\u0105da na mocny."
+    requiredClues: []
+    next: {fileID: 0}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0

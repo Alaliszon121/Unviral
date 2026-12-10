@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Clue_Kucharka_Examination
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Investigator
-  text: 1
+  speaker: Kucharka
+  text: "Przepraszam, nie mam czasu teraz rozmawia\u0107. Musze posprz\u0105ta\u0107 kuchni\u0119 przed ko\u0144cem dnia."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
@@ -21,18 +21,33 @@ MonoBehaviour:
   fallback: {fileID: 0}
   next: {fileID: 0}
   choices:
-  - label: 2
-    requiredClues: []
+  - label: "Czy mo\u017Ce mi pani powiedzie\u0107 co dzi\u015B by\u0142o na obiad?"
+    requiredClues:
+    - {fileID: 11400000, guid: f5aa8f48920cad148bdbb4f47bdf8f2c, type: 2}
     next: {fileID: 11400000, guid: af5762bc0bfc6cb4aaf06f80c886337f, type: 2}
     recordsDecision: 0
     topicId: 
     choiceId: 
     accuracy: 0
-  - label: 3
+  - label: "Do czego u\u017Cywa\u0142a pani tego p\u0142ynu do dezynfekcji? "
     requiredClues:
-    - {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
     - {fileID: 11400000, guid: e9ff744e9ad80574aa0274fc9a9d9a54, type: 2}
     next: {fileID: 11400000, guid: 9a7e1c5289e12b44498413ba1a90c140, type: 2}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0
+  - label: "Czy wie pani co\u015B o \u015Bladach kota? "
+    requiredClues:
+    - {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
+    next: {fileID: 11400000, guid: 3a00c045e10cb6e40b5999938d9ef9e5, type: 2}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0
+  - label: "Jasne, nie b\u0119d\u0119 pani przeszkadza\u0107."
+    requiredClues: []
+    next: {fileID: 0}
     recordsDecision: 0
     topicId: 
     choiceId: 

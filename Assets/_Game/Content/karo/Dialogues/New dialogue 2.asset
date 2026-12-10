@@ -12,12 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: New dialogue 2
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: 
-  text: 2
+  speaker: Kucharka
+  text: "O nie! Jeszcze jakie\u015B zosta\u0142y? My\u015Bla\u0142am, \u017Ce posprz\u0105ta\u0142am ju\u017C wszystkie."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
-  choices: []
+  choices:
+  - label: "Czy mo\u017Ce mi pani powiedzie\u0107 wi\u0119cej o tej sytuacji?"
+    requiredClues: []
+    next: {fileID: 11400000, guid: 805c872e2b299bb478e97fefd1f36a76, type: 2}
+    recordsDecision: 1
+    topicId: 
+    choiceId: 
+    accuracy: 0

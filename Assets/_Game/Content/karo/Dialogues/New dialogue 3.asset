@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: New dialogue 3
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: 
-  text: aha odp
+  speaker: Kucharka
+  text: "Oko\u0142o 15:00 przez okno wskoczy\u0142 kot. Wygoni\u0142am go, zanim wszed\u0142 do kuchni, ale i tak musia\u0142am zdezynfekowa\u0107 wszystkie stoliki i krzes\u0142a."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Clue_Uczennica_Examination
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Investigator
-  text: 1
+  speaker: Uczennica
+  text: "Cze\u015B\u0107, jestem Ala! Przepraszam, jestem zaj\u0119ta. "
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
@@ -21,10 +21,17 @@ MonoBehaviour:
   fallback: {fileID: 0}
   next: {fileID: 0}
   choices:
-  - label: New answer
+  - label: "Czy to ty zgubi\u0142a\u015B kota?"
     requiredClues:
     - {fileID: 11400000, guid: be098782a2aa12941b8eb1907bfef847, type: 2}
-    next: {fileID: 11400000, guid: 3a00c045e10cb6e40b5999938d9ef9e5, type: 2}
+    next: {fileID: 11400000, guid: 47e05e66700024a4e9aa8c5a1191e4a7, type: 2}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0
+  - label: Jasne, to nie przeszkadzam.
+    requiredClues: []
+    next: {fileID: 0}
     recordsDecision: 0
     topicId: 
     choiceId: 

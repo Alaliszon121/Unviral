@@ -12,12 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Cat owner
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: 
-  text: 
+  speaker: Uczennica
+  text: "Tak! Szukam go ju\u017C ponad tydzie\u0144! Widzia\u0142e\u015B go mo\u017Ce?"
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
-  choices: []
+  choices:
+  - label: Niestety nie.
+    requiredClues: []
+    next: {fileID: 11400000, guid: 25d51c28caf9d2f44965b03d9216cae6, type: 2}
+    recordsDecision: 1
+    topicId: 
+    choiceId: 
+    accuracy: 0

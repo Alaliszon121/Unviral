@@ -12,12 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Clue_Plakat_Examination
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Investigator
-  text: 1
+  speaker: Badacz
+  text: "Hm, komu\u015B zagin\u0105\u0142 kot."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
-  choices: []
+  choices:
+  - label: Biedaczek.
+    requiredClues: []
+    next: {fileID: 0}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Cat Hunger
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: 
-  text: 
+  speaker: Uczennica
+  text: "Och... Biedny Rudek. Min\u0119\u0142o tyle czasu, pewnie od dawna nic nie jad\u0142..."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

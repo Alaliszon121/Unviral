@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: New dialogue
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: 
-  text: 2a
+  speaker: Kucharka
+  text: "Dzi\u015B podawali\u015Bmy zup\u0119 z pora."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: New dialogue 1
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: 
-  text: 3a
+  speaker: Kucharka
+  text: "Musia\u0142am posprz\u0105ta\u0107 stoliki. Mieli\u015Bmy tu... ma\u0142y incydent."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
