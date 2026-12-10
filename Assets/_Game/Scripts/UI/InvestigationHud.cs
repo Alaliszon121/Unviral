@@ -23,6 +23,7 @@ namespace InvestigationGame
         private GameObject _settings;
         private Text _fontSizeLabel;
         private Text _fontColorLabel;
+        private Text _fontFontLabel;
         private float _feedbackUntil;
 
         public void Initialize(LevelSession session, Action resume, Action abort)
@@ -61,12 +62,12 @@ namespace InvestigationGame
             _layout.Get<Button>("settings").onClick.AddListener(() => ShowSettings(true));
             _layout.Get<Button>("settingsBack").onClick.AddListener(() => ShowSettings(false));
 
-            var sliderFont = _layout.Get<Slider>("fontSizeSlider");
-            sliderFont.minValue = 0;
-            sliderFont.maxValue = 2;
-            sliderFont.wholeNumbers = true;
-            sliderFont.SetValueWithoutNotify(FontScaler.SizeIndex);
-            sliderFont.onValueChanged.AddListener(value =>
+            var sliderFontSize = _layout.Get<Slider>("fontSizeSlider");
+            sliderFontSize.minValue = 0;
+            sliderFontSize.maxValue = 2;
+            sliderFontSize.wholeNumbers = true;
+            sliderFontSize.SetValueWithoutNotify(FontScaler.SizeIndex);
+            sliderFontSize.onValueChanged.AddListener(value =>
             {
                 FontScaler.SizeIndex = Mathf.RoundToInt(value);
                 RefreshFontSizeLabel();
@@ -79,13 +80,27 @@ namespace InvestigationGame
             sliderColor.minValue = 0;
             sliderColor.maxValue = 2;
             sliderColor.wholeNumbers = true;
-            sliderColor.SetValueWithoutNotify(FontScaler.ColorIndex);
+            sliderColor.SetValueWithoutNotify(FontScaler.ContrastIndex);
             sliderColor.onValueChanged.AddListener(value =>
             {
-                FontScaler.ColorIndex = Mathf.RoundToInt(value);
+                FontScaler.ContrastIndex = Mathf.RoundToInt(value);
                 RefreshFontColorLabel();
             });
-            RefreshFontColorLabel();
+            RefreshFontColorLabel(); 
+            
+            _fontFontLabel = _layout.Get<Text>("fontFontLabel");
+            
+            var sliderFont = _layout.Get<Slider>("fontFontSlider");
+            sliderFont.minValue = 0;
+            sliderFont.maxValue = 1;
+            sliderFont.wholeNumbers = true;
+            sliderFont.SetValueWithoutNotify(FontScaler.FontIndex);
+            sliderFont.onValueChanged.AddListener(value =>
+            {
+                FontScaler.FontIndex = Mathf.RoundToInt(value);
+                RefreshFontFontLabel();
+            });
+            RefreshFontFontLabel();
         }
 
         private void RefreshFontSizeLabel()
@@ -95,8 +110,14 @@ namespace InvestigationGame
         }
         private void RefreshFontColorLabel()
         {
-            string size = FontScaler.ColorIndex switch { 0 => "Dark", 2 => "Light", _ => "Gray" };
-            _fontColorLabel.text = "Font color: " + size;
+            string contrast = FontScaler.ContrastIndex switch { 0 => "Dark", 2 => "Light", _ => "Gray" };
+            _fontColorLabel.text = "Font color: " + contrast;
+        }
+        
+        private void RefreshFontFontLabel()
+        {
+            string fontType = FontScaler.FontIndex switch { 0 => "Nienormal", 1 => "Normal"};
+            _fontFontLabel.text = "Font type: " + fontType;
         }
 
         private void ShowSettings(bool visible)

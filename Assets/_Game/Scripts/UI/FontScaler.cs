@@ -9,12 +9,22 @@ namespace InvestigationGame
     {
         private const string PrefsKey = "FontSize";
         private static readonly float[] Scales = { .8f, 1f, 1.25f };
-        
-        private const string ColorsKey = "FontColor";
+
+        private const string ContrastKey = "FontContrast";
         private static readonly Color Color1 = new Color(1, 1, 1, 1.0f);
         private static readonly Color Color2 = new Color(1, 1, 1, 0.50f);
         private static readonly Color Color3 = new Color(1, 1, 1, 0.25f);
-        private static readonly Color[] FontColors = { Color3, Color2, Color1};
+        private static readonly Color[] FontContrasts = { Color3, Color2, Color1 };
+
+        private const string FontKey = "FontFont";
+        private static Font[] fontFonts;
+
+        private static Font[] FontFonts => fontFonts ??= new[]
+        {
+            Resources.Load<Font>("Fonts/Audiowide/Audiowide-Regular"),
+            Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf")
+        };
+
         private static event Action Changed;
 
         [SerializeField, HideInInspector] private int authoredSize;
@@ -31,12 +41,23 @@ namespace InvestigationGame
             }
         }
         
-        public static int ColorIndex
+        public static int ContrastIndex
         {
-            get => Mathf.Clamp(PlayerPrefs.GetInt(ColorsKey, 1), 0, FontColors.Length - 1);
+            get => Mathf.Clamp(PlayerPrefs.GetInt(ContrastKey, 1), 0, FontContrasts.Length - 1);
             set
             {
-                PlayerPrefs.SetInt(ColorsKey, Mathf.Clamp(value, 0, FontColors.Length - 1));
+                PlayerPrefs.SetInt(ContrastKey, Mathf.Clamp(value, 0, FontContrasts.Length - 1));
+                PlayerPrefs.Save();
+                Changed?.Invoke();
+            }
+        }
+        
+        public static int FontIndex
+        {
+            get => Mathf.Clamp(PlayerPrefs.GetInt(FontKey, 1), 0, FontFonts.Length - 1);
+            set
+            {
+                PlayerPrefs.SetInt(FontKey, Mathf.Clamp(value, 0, FontFonts.Length - 1));
                 PlayerPrefs.Save();
                 Changed?.Invoke();
             }
@@ -71,9 +92,8 @@ namespace InvestigationGame
             text.fontSize = Mathf.RoundToInt(authoredSize * scale);
             text.verticalOverflow = scale > 1f ? VerticalWrapMode.Overflow : authoredOverflow;
             
-            var color = FontColors[ColorIndex];
-            
-            text.color = color;
+            text.color = FontContrasts[ContrastIndex];
+            text.font = FontFonts[FontIndex];
         }
     }
 }
