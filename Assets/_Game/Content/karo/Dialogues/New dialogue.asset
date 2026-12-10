@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: New dialogue
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kucharka
+  avatar: {fileID: 2724314462922940977, guid: 6c7fce565a321a245bbcdb0b3e55a3b8, type: 3}
   text: "Dzi\u015B podawali\u015Bmy zup\u0119 z pora."
   voice: {fileID: 0}
   advanceMode: 0
