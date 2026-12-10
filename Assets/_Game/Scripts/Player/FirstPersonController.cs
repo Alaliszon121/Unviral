@@ -59,8 +59,20 @@ namespace InvestigationGame
             Vector2 move = _input.FindGameplayAction("Move")?.ReadValue<Vector2>() ?? Vector2.zero;
             move = Vector2.ClampMagnitude(move, 1f);
             Vector3 horizontal = (transform.right * move.x + transform.forward * move.y) * movementSpeed;
+
             if (_controller.isGrounded && _verticalSpeed <= 0f)
-                _verticalSpeed = -2f;
+            {
+                if (_input.FindGameplayAction("Jump")?.WasPressedThisFrame() == true)
+                {
+                    _verticalSpeed = 5f;
+                }
+                else
+                {
+                    _verticalSpeed = -2f;
+                }
+            }
+
+            
             else
                 _verticalSpeed -= gravity * Time.deltaTime;
 
