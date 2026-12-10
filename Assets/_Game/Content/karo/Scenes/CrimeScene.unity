@@ -5795,6 +5795,10 @@ PrefabInstance:
       propertyPath: facePlayer
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3767203079805949094, guid: 4d16b22885938ff44876aa4fe1d1913f, type: 3}
+      propertyPath: audioClueCollect
+      value: 
+      objectReference: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
     - target: {fileID: 3826685480916323978, guid: 4d16b22885938ff44876aa4fe1d1913f, type: 3}
       propertyPath: m_Size.x
       value: 0.42
@@ -8285,6 +8289,10 @@ PrefabInstance:
       propertyPath: facePlayer
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4335593338628707668, guid: a74d89efd3104e34c89f512d03682ab7, type: 3}
+      propertyPath: audioClueCollect
+      value: 
+      objectReference: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
     - target: {fileID: 4335593338628707668, guid: a74d89efd3104e34c89f512d03682ab7, type: 3}
       propertyPath: physicalInspection
       value: 0
@@ -11028,6 +11036,10 @@ PrefabInstance:
       propertyPath: facePlayer
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8154809149909450106, guid: 31ee6a4b3c5900947845b39192230408, type: 3}
+      propertyPath: audioClueCollect
+      value: 
+      objectReference: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
     - target: {fileID: 8913894941338741786, guid: 31ee6a4b3c5900947845b39192230408, type: 3}
       propertyPath: m_Name
       value: Clue_Kucharka
@@ -14433,6 +14445,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8178602534352225074, guid: b7f0c10538228eb4ba80c9edd473a87f, type: 3}
+      propertyPath: audioClueCollect
+      value: 
+      objectReference: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
     - target: {fileID: 8178602534352225074, guid: b7f0c10538228eb4ba80c9edd473a87f, type: 3}
       propertyPath: teacherBannerAnchor
       value: 
@@ -18482,6 +18498,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: c78d55c9bdba2a94ebf01bae388977bb, type: 2}
     - target: {fileID: -505326441548349514, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
+      propertyPath: audioClueCollect
+      value: 
+      objectReference: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
+    - target: {fileID: -505326441548349514, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
       propertyPath: teacherBannerAnchor
       value: 
       objectReference: {fileID: 682910312}
@@ -19841,6 +19861,10 @@ PrefabInstance:
       propertyPath: clue
       value: 
       objectReference: {fileID: 11400000, guid: be098782a2aa12941b8eb1907bfef847, type: 2}
+    - target: {fileID: -505326441548349514, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
+      propertyPath: audioClueCollect
+      value: 
+      objectReference: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
     - target: {fileID: -505326441548349514, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
       propertyPath: teacherBannerAnchor
       value: 
@@ -23122,6 +23146,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clue_Plyn
       objectReference: {fileID: 0}
+    - target: {fileID: 7601698921730703791, guid: 8c796cc569d75f746841a2c8b90b409d, type: 3}
+      propertyPath: audioClueCollect
+      value: 
+      objectReference: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
     - target: {fileID: 8971401011974887074, guid: 8c796cc569d75f746841a2c8b90b409d, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.778417

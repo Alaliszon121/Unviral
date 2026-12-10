@@ -34,7 +34,7 @@ namespace InvestigationGame
         }
 
         private bool IsVideoPhase => director.Phase == LevelPhase.IntroVideo ||
-            director.Phase == LevelPhase.OutroVideo;
+            director.Phase == LevelPhase.OutroVideo || director.Phase == LevelPhase.EndVideo;
 
         private void Refresh()
         {
@@ -57,7 +57,7 @@ namespace InvestigationGame
                 ? _layout.Message("missing").Replace("{error}", video.Failure ?? "")
                 : video.State == VideoPlaybackState.Preparing ? _layout.Message("loading") : _layout.Message("playing");
             _advance.gameObject.SetActive(true);
-            _advanceText.text = missing
+            _advanceText.text = missing && director.Phase != LevelPhase.EndVideo
                 ? director.Phase == LevelPhase.IntroVideo ? _layout.Message("enter") : _layout.Message("friend")
                 : _layout.Message("skip");
             _abort.interactable = true;
@@ -67,6 +67,7 @@ namespace InvestigationGame
         {
             if (director.Phase == LevelPhase.IntroVideo) director.TryCompleteIntro();
             else if (director.Phase == LevelPhase.OutroVideo) director.TryCompleteOutro();
+            else if (director.Phase == LevelPhase.EndVideo) director.TryCompleteEndVideo();
         }
 
         private void Update()

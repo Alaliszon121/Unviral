@@ -10,6 +10,7 @@ namespace InvestigationGame
         OutroVideo,
         Conversation,
         Consequences,
+        EndVideo,
         Completed
     }
 }
