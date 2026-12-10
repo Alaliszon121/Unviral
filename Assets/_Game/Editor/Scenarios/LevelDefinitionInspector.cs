@@ -66,18 +66,16 @@ namespace InvestigationGame.Editor
 
             EditorGUILayout.Space();
             serializedObject.Update();
-            EditorGUILayout.LabelField("Cinematics", EditorStyles.boldLabel);
             EditorGUILayout.PropertyField(serializedObject.FindProperty("introVideo"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("outroVideo"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("introFallbackArt"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("outroFallbackArt"));
             EditorGUILayout.HelpBox("Assign a still image if a clip is missing or still being prepared. Clear the clip to use the still instead.", MessageType.Info);
             EditorGUILayout.Space();
-            EditorGUILayout.LabelField("Narrative", EditorStyles.boldLabel);
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("teacherDescription"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("friendConversation"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("endings"), true);
             EditorGUILayout.PropertyField(serializedObject.FindProperty("fallbackEnding"));
-            EditorGUILayout.LabelField("Fallback dialogue", EditorStyles.miniBoldLabel);
             EditorGUILayout.PropertyField(serializedObject.FindProperty("fallbackFriendSpeaker"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("fallbackFriendText"));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("fallbackEndingSpeaker"));

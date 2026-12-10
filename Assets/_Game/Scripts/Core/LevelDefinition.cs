@@ -29,6 +29,8 @@ namespace InvestigationGame
         public VideoClip IntroVideo => introVideo;
         public VideoClip OutroVideo => outroVideo;
 
+        [Header("Teacher")]
+        [SerializeField] private string teacherDescription = "Pomocny tekst dla nauczyciela.";
         [Header("Narrative")]
         [SerializeField] private DialogueNode friendConversation;
         [Header("Fallback dialogue (only when no dialogue asset is assigned)")]
@@ -36,6 +38,7 @@ namespace InvestigationGame
         [SerializeField, TextArea] private string fallbackFriendText = "What did you discover?";
         [SerializeField] private string fallbackEndingSpeaker = "Consequences";
         [SerializeField, TextArea] private string fallbackEndingText = "Your conversation has ended.";
+        public string TeacherDescription => teacherDescription;
         public string FallbackFriendSpeaker => fallbackFriendSpeaker;
         public string FallbackFriendText => fallbackFriendText;
         public string FallbackEndingSpeaker => fallbackEndingSpeaker;
