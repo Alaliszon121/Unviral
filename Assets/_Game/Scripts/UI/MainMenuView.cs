@@ -15,19 +15,19 @@ namespace InvestigationGame
         private readonly List<Button> _buttons = new();
         private readonly List<(Text label, LevelDefinition level)> _caseLabels = new();
         private UiLayout _layout;
-        private Text _status;
+        //private Text _status;
         private Toggle _teacherMode;
 
         private void Start()
         {
             _layout = UiLayout.Spawn(transform, layoutPrefab, "MainMenu");
-            _status = _layout.Get<Text>("status");
+            //_status = _layout.Get<Text>("status");
             var quit = _layout.Get<Button>("quit");
             quit.onClick.AddListener(Application.Quit);
             quit.gameObject.SetActive(!Application.isEditor);
             if (menu == null)
             {
-                _status.text = _layout.Message("missingMenu");
+                //_status.text = _layout.Message("missingMenu");
                 return;
             }
             foreach (var slot in _layout.slots)
@@ -86,7 +86,7 @@ namespace InvestigationGame
 
         private void Refresh()
         {
-            _status.text = menu.Error ?? _layout.Message(menu.IsBusy ? "loading" : "ready");
+            //_status.text = menu.Error ?? _layout.Message(menu.IsBusy ? "loading" : "ready");
             foreach (var button in _buttons) button.interactable = !menu.IsBusy;
             if (_teacherMode != null) _teacherMode.interactable = !menu.IsBusy;
         }

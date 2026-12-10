@@ -15,7 +15,7 @@ MonoBehaviour:
   root: {fileID: 11400000, guid: 97918a21428e7e74484934af32d4293b, type: 2}
   entries:
   - node: {fileID: 11400000, guid: 97918a21428e7e74484934af32d4293b, type: 2}
-    position: {x: 0, y: -0.86956525}
+    position: {x: -3.2239573, y: 3.1604044}
   - node: {fileID: 11400000, guid: af5762bc0bfc6cb4aaf06f80c886337f, type: 2}
     position: {x: 411.75784, y: -75.23045}
   - node: {fileID: 11400000, guid: 9a7e1c5289e12b44498413ba1a90c140, type: 2}

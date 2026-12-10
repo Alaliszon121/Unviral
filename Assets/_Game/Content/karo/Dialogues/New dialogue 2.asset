@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: New dialogue 2
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kucharka
+  avatar: {fileID: 921194773120219667, guid: 7d77d321a80ce004ea8c464746c60733, type: 3}
   text: "O nie! Jeszcze jakie\u015B zosta\u0142y? My\u015Bla\u0142am, \u017Ce posprz\u0105ta\u0142am ju\u017C wszystkie."
   voice: {fileID: 0}
   advanceMode: 0

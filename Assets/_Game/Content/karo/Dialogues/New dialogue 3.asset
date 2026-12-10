@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: New dialogue 3
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kucharka
+  avatar: {fileID: 921194773120219667, guid: 7d77d321a80ce004ea8c464746c60733, type: 3}
   text: "Oko\u0142o 15:00 przez okno wskoczy\u0142 kot. Wygoni\u0142am go, zanim wszed\u0142 do kuchni, ale i tak musia\u0142am zdezynfekowa\u0107 wszystkie stoliki i krzes\u0142a."
   voice: {fileID: 0}
   advanceMode: 0

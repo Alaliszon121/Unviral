@@ -257,15 +257,15 @@ MonoBehaviour:
 
       {error}'
   - key: loading
-    value: "Loading video\u2026 \xB7 Esc to skip"
+    value: "\u0141aduj\u0119 wideo... \xB7 Esc \u017Ceby pomin\u0105\u0107"
   - key: playing
-    value: Esc to skip
+    value: "Esc \u017Ceby pomin\u0105\u0107"
   - key: enter
-    value: Enter crime scene
+    value: "Wejd\u017A do poziomu"
   - key: friend
-    value: Talk to friend
+    value: Porozmawiaj z przyjacielem
   - key: skip
-    value: Skip video
+    value: "Pomi\u0144 wideo"
 --- !u!1 &8663571344758847674
 GameObject:
   m_ObjectHideFlags: 0
@@ -367,15 +367,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3866860079723224108, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Color.b
-      value: 0.48111293
+      value: 0.690566
       objectReference: {fileID: 0}
     - target: {fileID: 3866860079723224108, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Color.g
-      value: 0.4392157
+      value: 0.690566
       objectReference: {fileID: 0}
     - target: {fileID: 3866860079723224108, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Color.r
-      value: 0.8666667
+      value: 0.690566
       objectReference: {fileID: 0}
     - target: {fileID: 6199137703107794855, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Name
@@ -521,6 +521,18 @@ PrefabInstance:
     - target: {fileID: 2533129948980918655, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_FontData.m_FontSize
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866860079723224108, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.87169814
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866860079723224108, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.62997913
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866860079723224108, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.60360986
       objectReference: {fileID: 0}
     - target: {fileID: 6199137703107794855, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Name

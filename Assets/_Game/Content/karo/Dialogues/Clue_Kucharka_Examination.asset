@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Clue_Kucharka_Examination
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kucharka
+  avatar: {fileID: 2724314462922940977, guid: 6c7fce565a321a245bbcdb0b3e55a3b8, type: 3}
   text: "Przepraszam, nie mam czasu teraz rozmawia\u0107. Musze posprz\u0105ta\u0107 kuchni\u0119 przed ko\u0144cem dnia."
   voice: {fileID: 0}
   advanceMode: 0
