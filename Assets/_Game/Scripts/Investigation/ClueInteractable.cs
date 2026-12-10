@@ -9,6 +9,7 @@ namespace InvestigationGame
 
         [Header("Physical inspection")]
         [SerializeField] private bool physicalInspection = true;
+        [SerializeField] private bool facePlayer = false;
         [Tooltip("Optional child containing the original world visuals. Defaults to this object.")]
         [SerializeField] private Transform worldVisualRoot;
         [Tooltip("Optional separate static mesh model or prefab. Defaults to the world visual.")]
@@ -25,6 +26,7 @@ namespace InvestigationGame
         public float TeacherBannerHeight => teacherBannerHeight;
         public ClueDefinition Definition => clue;
         public bool PhysicalInspection => physicalInspection;
+        public bool FacePlayer => facePlayer;
         public Transform WorldVisual => worldVisualRoot != null && worldVisualRoot.IsChildOf(transform)
             ? worldVisualRoot : transform;
         public Transform InspectionVisual => inspectionVisual != null ? inspectionVisual : WorldVisual;

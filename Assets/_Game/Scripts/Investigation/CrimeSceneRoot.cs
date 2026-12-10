@@ -75,6 +75,17 @@ namespace InvestigationGame
 
             _inspecting = true;
             bool hasVisual = inspection.TryOpen(target);
+            if (!hasVisual)
+            {
+                if (target.FacePlayer)
+                {
+                   GameObject Player = GameObject.FindWithTag("Player");
+                   if (Player != null)
+                   {
+                       target.transform.rotation = (Player.transform.rotation * Quaternion.Euler(0.0f, 180.0f, 0.0f));
+                   }
+                }
+            }
             var clue = target.Definition;
             Session.DiscoverClue(clue); // repeat inspections never duplicate evidence
             hud.SetInspecting(true, hasVisual);

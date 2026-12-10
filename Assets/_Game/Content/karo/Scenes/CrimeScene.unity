@@ -4328,6 +4328,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clue_Uczennica
       objectReference: {fileID: 0}
+    - target: {fileID: 3767203079805949094, guid: 4d16b22885938ff44876aa4fe1d1913f, type: 3}
+      propertyPath: facePlayer
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3826685480916323978, guid: 4d16b22885938ff44876aa4fe1d1913f, type: 3}
       propertyPath: m_Size.x
       value: 0.42
@@ -5593,7 +5597,7 @@ GameObject:
   - component: {fileID: 583341673}
   m_Layer: 2
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8267,6 +8271,10 @@ PrefabInstance:
     - target: {fileID: 7990465200947155064, guid: 31ee6a4b3c5900947845b39192230408, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8154809149909450106, guid: 31ee6a4b3c5900947845b39192230408, type: 3}
+      propertyPath: facePlayer
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8913894941338741786, guid: 31ee6a4b3c5900947845b39192230408, type: 3}
       propertyPath: m_Name
