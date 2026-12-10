@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 875bb2459eb04efaa4a394fd9e30e51f, type: 3}
+  m_Name: Layout_32ae78c331964174885dc29c402f69a3_11400000
+  m_EditorClassIdentifier: InvestigationGame.Editor::InvestigationGame.Editor.NarrativeGraphLayout
+  root: {fileID: 11400000, guid: 32ae78c331964174885dc29c402f69a3, type: 2}
+  entries:
+  - node: {fileID: 11400000, guid: 32ae78c331964174885dc29c402f69a3, type: 2}
+    position: {x: 0.86956525, y: 0}
+  - node: {fileID: 11400000, guid: a9d5c9c84f99e2741b8accb303d4f674, type: 2}
+    position: {x: 391.3045, y: 170.43501}

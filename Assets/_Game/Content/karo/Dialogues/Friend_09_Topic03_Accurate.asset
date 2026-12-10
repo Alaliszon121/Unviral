@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Friend_09_Topic03_Accurate
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
-  text: "No, lepiej unikajmy sto\u0142\xF3wki w przysz\u0142o\u015Bci."
+  text: "Ech, mam nadziej\u0119, \u017Ce nic nam nie b\u0119dzie."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

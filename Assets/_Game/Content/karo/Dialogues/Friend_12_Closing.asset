@@ -25,6 +25,6 @@ MonoBehaviour:
     requiredClues: []
     next: {fileID: 11400000, guid: 513c42fce5e4723488ef9beb9bccaa7d, type: 2}
     recordsDecision: 1
-    topicId: 
-    choiceId: 
+    topicId: ending_accurate
+    choiceId: ending_accurate
     accuracy: 1

@@ -25,8 +25,8 @@ MonoBehaviour:
     requiredClues: []
     next: {fileID: 11400000, guid: a1e68af5d5232cf4b943559265c7ec5f, type: 2}
     recordsDecision: 1
-    topicId: topic_3
-    choiceId: inaccurate
+    topicId: ending_inaccurate
+    choiceId: ending_inaccurate
     accuracy: 2
   - label: "Nie w czasie obiadu, tylko po nim. Obiad sko\u0144czy\u0142 si\u0119 o 14:00"
     requiredClues:

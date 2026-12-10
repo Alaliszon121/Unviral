@@ -17,8 +17,7 @@ MonoBehaviour:
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
-  requiredClues:
-  - {fileID: 11400000, guid: e7916fb7b4df74646b7cde8d6ebad318, type: 2}
+  requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
   choices:
@@ -31,10 +30,10 @@ MonoBehaviour:
     accuracy: 0
   - label: "Masz racj\u0119, nagranie nie mo\u017Ce k\u0142ama\u0107."
     requiredClues: []
-    next: {fileID: 11400000, guid: 2811df214348fd84da62a4d75e3dd096, type: 2}
+    next: {fileID: 11400000, guid: a1e68af5d5232cf4b943559265c7ec5f, type: 2}
     recordsDecision: 1
-    topicId: topic_2
-    choiceId: inaccurate
+    topicId: ending_inaccurate
+    choiceId: ending_inaccurate
     accuracy: 2
   - label: To nagranie jest prawdzie, ale wyrwane z kontekstu.
     requiredClues:
@@ -46,6 +45,6 @@ MonoBehaviour:
     - {fileID: 11400000, guid: be098782a2aa12941b8eb1907bfef847, type: 2}
     next: {fileID: 11400000, guid: 103912c8650bec145a313c4347b783c9, type: 2}
     recordsDecision: 1
-    topicId: 
+    topicId: accurate
     choiceId: accurate
     accuracy: 1

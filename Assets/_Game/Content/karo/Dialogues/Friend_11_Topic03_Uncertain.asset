@@ -25,13 +25,13 @@ MonoBehaviour:
     requiredClues: []
     next: {fileID: 11400000, guid: db58f2488d060e1459880bebc6fdf65f, type: 2}
     recordsDecision: 1
-    topicId: 
-    choiceId: uncertain
+    topicId: ending_uncertain
+    choiceId: ending_uncertain
     accuracy: 0
   - label: "Masz racj\u0119. No i wideo nie mo\u017Ce k\u0142ama\u0107."
     requiredClues: []
     next: {fileID: 11400000, guid: a1e68af5d5232cf4b943559265c7ec5f, type: 2}
     recordsDecision: 1
-    topicId: 
-    choiceId: 
+    topicId: ending_inaccurate
+    choiceId: ending_inaccurate
     accuracy: 2
