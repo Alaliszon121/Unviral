@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
+  m_Name: New dialogue 7
+  m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
+  speaker: "Ch\u0142opiec"
+  text: "No, na pewno to nie wiem? Ale co innego by to mog\u0142o by\u0107?"
+  voice: {fileID: 0}
+  advanceMode: 0
+  noVoiceDelay: 2
+  requiredClues: []
+  fallback: {fileID: 0}
+  next: {fileID: 0}
+  choices:
+  - label: "W\u0142\xF3kna z pora? Dodawano go dzi\u015B do obiadu."
+    requiredClues:
+    - {fileID: 11400000, guid: f5aa8f48920cad148bdbb4f47bdf8f2c, type: 2}
+    next: {fileID: 0}
+    recordsDecision: 1
+    topicId: 
+    choiceId: 
+    accuracy: 1
