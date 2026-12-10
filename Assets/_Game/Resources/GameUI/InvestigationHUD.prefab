@@ -130,7 +130,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 360, y: 267.63773}
+  m_SizeDelta: {x: 360, y: 238.66666}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2104055485742702327
 CanvasRenderer:
@@ -374,15 +374,15 @@ MonoBehaviour:
     target: {fileID: 7113551052334791738}
   messages:
   - key: evidence
-    value: 'Evidence: {count}/{minimum}'
+    value: 'Dowody: {count}/{minimum}'
   - key: exitReady
-    value: Exit available
+    value: "Wyj\u015Bcie dost\u0119pne"
   - key: exitLocked
-    value: Find clues to unlock the exit
+    value: "Znajd\u017A dowody aby odblokowa\u0107 wyj\u015Bcie"
   - key: close
-    value: "Q / ESC \u2014 close"
+    value: Q / ESC - zamknij
   - key: pause
-    value: "ESC \u2014 pause"
+    value: ESC - pauzuj
   - key: prompt
     value: '[E] {prompt}'
 --- !u!1 &1073900800362566389
@@ -610,7 +610,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Font type: Gray'
+  m_Text: 'Typ czcionki: '
 --- !u!1 &1726854309109530510
 GameObject:
   m_ObjectHideFlags: 0
@@ -1213,9 +1213,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Progress
-
-'
+  m_Text: "POST\u0118P"
 --- !u!1 &3807698593406344231
 GameObject:
   m_ObjectHideFlags: 0
@@ -1369,7 +1367,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Font color: Gray'
+  m_Text: 'Kolor czcionki: Szary'
 --- !u!1 &4572573107525758927
 GameObject:
   m_ObjectHideFlags: 0
@@ -1913,8 +1911,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 180, y: -49.818867}
-  m_SizeDelta: {x: 320, y: 59.637733}
+  m_AnchoredPosition: {x: 180, y: -35.333332}
+  m_SizeDelta: {x: 320, y: 30.666666}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6625301001415539476
 CanvasRenderer:
@@ -1957,7 +1955,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: INVESTIGATION PAUSED
+  m_Text: PAUZA
 --- !u!1 &6060228763959680972
 GameObject:
   m_ObjectHideFlags: 0
@@ -2036,7 +2034,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: ITEMS
+  m_Text: EKWIPUNEK
 --- !u!1 &7284504367553504713
 GameObject:
   m_ObjectHideFlags: 0
@@ -2190,7 +2188,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Font size: Medium'
+  m_Text: "Wielko\u015B\u0107 czcionki: \u015Arednia"
 --- !u!1 &7312045518203300104
 GameObject:
   m_ObjectHideFlags: 0
@@ -2838,7 +2836,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Collected: item'
+  m_Text: 'Zebrano: '
 --- !u!114 &4240154688543387067
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3156,7 +3154,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Settings
+  m_Text: Ustawienia
 --- !u!1001 &1150591997602613711
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3167,7 +3165,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2533129948980918655, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Text
-      value: Resume
+      value: "Wzn\xF3w"
       objectReference: {fileID: 0}
     - target: {fileID: 6199137703107794855, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Name
@@ -3239,7 +3237,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8304138977380445268, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -112.63773
+      value: -83.666664
       objectReference: {fileID: 0}
     - target: {fileID: 8304138977380445268, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3284,7 +3282,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2533129948980918655, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Text
-      value: Settings
+      value: Ustawienia
       objectReference: {fileID: 0}
     - target: {fileID: 6199137703107794855, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Name
@@ -3356,7 +3354,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8304138977380445268, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -168.63773
+      value: -139.66666
       objectReference: {fileID: 0}
     - target: {fileID: 8304138977380445268, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3401,7 +3399,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2533129948980918655, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Text
-      value: Abort to menu
+      value: "Wyjd\u017A do menu"
       objectReference: {fileID: 0}
     - target: {fileID: 6199137703107794855, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_Name
@@ -3473,7 +3471,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8304138977380445268, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -224.63773
+      value: -195.66666
       objectReference: {fileID: 0}
     - target: {fileID: 8304138977380445268, guid: c9f0dafb6c323f5428c83ffad65e0be6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
