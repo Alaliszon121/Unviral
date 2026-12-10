@@ -257,15 +257,15 @@ MonoBehaviour:
 
       {error}'
   - key: loading
-    value: "Loading video\u2026 \xB7 Esc to skip"
+    value: "\u0141aduj\u0119 wideo... \xB7 Esc \u017Ceby pomin\u0105\u0107"
   - key: playing
-    value: Esc to skip
+    value: "Esc \u017Ceby pomin\u0105\u0107"
   - key: enter
-    value: Enter crime scene
+    value: "Wejd\u017A do poziomu"
   - key: friend
-    value: Talk to friend
+    value: Porozmawiaj z przyjacielem
   - key: skip
-    value: Skip video
+    value: "Pomi\u0144 wideo"
 --- !u!1 &8663571344758847674
 GameObject:
   m_ObjectHideFlags: 0

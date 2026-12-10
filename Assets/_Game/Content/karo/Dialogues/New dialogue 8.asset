@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: New dialogue 8
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: "Ch\u0142opiec"
+  avatar: {fileID: 9204580658708987155, guid: 890b5aec6c6ac7a4a90f123fe47b1cb4, type: 3}
   text: Na pewno to nie, ale co innego?
   voice: {fileID: 0}
   advanceMode: 0
