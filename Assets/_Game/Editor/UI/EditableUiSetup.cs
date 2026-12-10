@@ -353,6 +353,12 @@ namespace InvestigationGame.Editor
         {
             var canvas = Screen("Dialogue", 30);
             var panel = Panel(canvas, "Dialogue panel", new Vector2(.5f, 0), new Vector2(.5f, 0), new Vector2(0, 30), 820);
+            var avatarRect = Rect(panel, "Avatar");
+            Anchor(avatarRect, new Vector2(.5f, 1), new Vector2(.5f, 0), new Vector2(0, 8), new Vector2(160, 160));
+            avatarRect.gameObject.AddComponent<LayoutElement>().ignoreLayout = true;
+            var avatar = avatarRect.gameObject.AddComponent<Image>();
+            avatar.preserveAspect = true;
+            avatar.raycastTarget = false;
             var speaker = Label(panel, "Speaker", "Friend", 25);
             speaker.color = new Color(.49f, .84f, .94f);
             var line = Label(panel, "Dialogue text", "What did you discover?", 23);
@@ -362,7 +368,7 @@ namespace InvestigationGame.Editor
             var choice = MakeButton(choices, "Choice example", "The video left out important context.");
             var next = MakeButton(panel, "Continue", "Continue");
             var close = MakeButton(panel, "Close inspection", "Close inspection");
-            return Copy(Bind(canvas.gameObject, ("speaker", speaker), ("line", line), ("hint", hint), ("choices", choices),
+            return Copy(Bind(canvas.gameObject, ("speaker", speaker), ("avatar", avatar), ("line", line), ("hint", hint), ("choices", choices),
                 ("choiceTemplate", choice), ("continue", next.Get<Button>("button")), ("close", close.Get<Button>("button"))),
                 ("narration", "Narration"), ("auto", "Automatically continues after voice-over · Space to skip"),
                 ("advance", "Space or Continue"), ("choose", "Choose a response"), ("inspectionSuffix", " · Q / Esc to close"));

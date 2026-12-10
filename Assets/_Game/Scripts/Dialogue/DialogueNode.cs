@@ -8,6 +8,8 @@ namespace InvestigationGame
     public sealed class DialogueNode : ScriptableObject
     {
         [SerializeField] private string speaker;
+        [Tooltip("Optional portrait for this dialogue node. Leave empty to hide it.")]
+        [SerializeField] private Sprite avatar;
         [TextArea(3, 8)] [SerializeField] private string text;
         [SerializeField] private AudioClip voice;
         [SerializeField] private DialogueAdvanceMode advanceMode;
@@ -23,6 +25,7 @@ namespace InvestigationGame
         [SerializeField] private DialogueChoice[] choices = Array.Empty<DialogueChoice>();
 
         public string Speaker => speaker;
+        public Sprite Avatar => avatar;
         public string Text => text;
         public AudioClip Voice => voice;
         public DialogueAdvanceMode AdvanceMode => advanceMode;

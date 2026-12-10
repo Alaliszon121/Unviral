@@ -11,6 +11,8 @@ namespace InvestigationGame
         [SerializeField] private UiLayout layoutPrefab;
         private UiLayout _layout;
         private Text _speaker, _line, _hint;
+        private Image _avatar;
+        private bool _missingAvatarWarning;
         private RectTransform _choices;
         private Button _advance, _cancel;
         private readonly List<UiLayout> _rows = new();
@@ -22,6 +24,17 @@ namespace InvestigationGame
             _layout = UiLayout.Spawn(transform, layoutPrefab, "Dialogue");
             _speaker = _layout.Get<Text>("speaker");
             _line = _layout.Get<Text>("line");
+            foreach (var slot in _layout.slots)
+                if (slot != null && slot.key == "avatar" && slot.target is Image image && image != null)
+                {
+                    _avatar = image;
+                    break;
+                }
+            if (_avatar != null)
+            {
+                _avatar.raycastTarget = false;
+                _avatar.gameObject.SetActive(false);
+            }
             _hint = _layout.Get<Text>("hint");
             _choices = _layout.Get<RectTransform>("choices");
             _advance = _layout.Get<Button>("continue");
@@ -40,6 +53,16 @@ namespace InvestigationGame
             _onCancel = allowCancel ? cancel : null;
             _speaker.text = string.IsNullOrWhiteSpace(node.Speaker) ? _layout.Message("narration") : node.Speaker;
             _line.text = node.Text ?? "";
+            if (_avatar != null)
+            {
+                _avatar.sprite = node.Avatar;
+                _avatar.gameObject.SetActive(node.Avatar != null);
+            }
+            else if (node.Avatar != null && !_missingAvatarWarning)
+            {
+                _missingAvatarWarning = true;
+                Debug.LogWarning("Dialogue layout has no avatar Image binding. Add a UiLayout slot named 'avatar' to display portraits.", this);
+            }
             _advance.gameObject.SetActive(choices.Count == 0);
             _cancel.gameObject.SetActive(allowCancel);
             _hint.text = choices.Count == 0

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Clue_02_Camera
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Investigator
+  avatar: {fileID: 21300000, guid: f9543baf705b8de4aa634a540346082a, type: 3}
   text: Looks like proffesional filming camera - like the ones used on movie sets.
   voice: {fileID: 0}
   advanceMode: 0
