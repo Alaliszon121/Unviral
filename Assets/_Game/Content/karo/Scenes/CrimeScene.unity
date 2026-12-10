@@ -6338,6 +6338,37 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.0000049, y: 0.9490371, z: 0.9912641}
   m_Center: {x: 0.00000047683716, y: 0.4745186, z: 0.10427234}
+--- !u!1 &657657247
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 657657248}
+  m_Layer: 0
+  m_Name: Poster2_TeacherNotePlacement
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &657657248
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 657657247}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 10.93, y: 2.498, z: 0.011}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &659505428
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6565,6 +6596,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3126809019287843314, guid: 8704b333122b171438bbc872e1e25b62, type: 3}
   m_PrefabInstance: {fileID: 682857144}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &682910311
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 682910312}
+  m_Layer: 0
+  m_Name: Poster1_TeacherNotePlacement
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &682910312
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682910311}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.853, y: 2.012, z: 4.298}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &690796865
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11087,6 +11149,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8178602534352225074, guid: b7f0c10538228eb4ba80c9edd473a87f, type: 3}
+      propertyPath: teacherBannerAnchor
+      value: 
+      objectReference: {fileID: 1902213302}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14450,6 +14516,10 @@ PrefabInstance:
       propertyPath: clue
       value: 
       objectReference: {fileID: 11400000, guid: c78d55c9bdba2a94ebf01bae388977bb, type: 2}
+    - target: {fileID: -505326441548349514, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
+      propertyPath: teacherBannerAnchor
+      value: 
+      objectReference: {fileID: 682910312}
     - target: {fileID: 5677238252933850346, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.54942775
@@ -15461,6 +15531,10 @@ PrefabInstance:
       propertyPath: clue
       value: 
       objectReference: {fileID: 11400000, guid: be098782a2aa12941b8eb1907bfef847, type: 2}
+    - target: {fileID: -505326441548349514, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
+      propertyPath: teacherBannerAnchor
+      value: 
+      objectReference: {fileID: 657657248}
     - target: {fileID: 5677238252933850346, guid: 0f5ca8b0f02470c43ab42233cab4e4c3, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.5143142
@@ -23682,6 +23756,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6163700729216681796, guid: 8dba0b0de48a878449984c0aaede9cea, type: 3}
   m_PrefabInstance: {fileID: 1898106688}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1902213301
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1902213302}
+  m_Layer: 0
+  m_Name: Por_TeacherNotePlacement
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1902213302
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902213301}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -8.339, y: 1.611, z: 11.456}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1903192379
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25717,3 +25822,6 @@ SceneRoots:
   - {fileID: 921407653}
   - {fileID: 1334724211}
   - {fileID: 253704832}
+  - {fileID: 682910312}
+  - {fileID: 657657248}
+  - {fileID: 1902213302}
