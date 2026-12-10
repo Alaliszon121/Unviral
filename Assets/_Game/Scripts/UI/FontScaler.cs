@@ -27,7 +27,7 @@ namespace InvestigationGame
 
         public static float SizeIndex
         {
-            get => Mathf.Clamp(PlayerPrefs.GetFloat(PrefsKey), 0.8f, 1.2f);
+            get => Mathf.Clamp(PlayerPrefs.GetFloat(PrefsKey, 1), 0.8f, 1.2f);
             set
             {
                 PlayerPrefs.SetFloat(PrefsKey, Mathf.Clamp(value, 0.8f, 1.2f));
@@ -38,7 +38,7 @@ namespace InvestigationGame
         
         public static float ContrastIndex
         {
-            get => Mathf.Clamp(PlayerPrefs.GetFloat(ContrastKey),  0.1f, 1);
+            get => Mathf.Clamp(PlayerPrefs.GetFloat(ContrastKey, 1),  0.1f, 1);
             set
             {
                 PlayerPrefs.SetFloat(ContrastKey, Mathf.Clamp(value, 0.1f, 1));
@@ -49,7 +49,7 @@ namespace InvestigationGame
         
         public static int FontIndex
         {
-            get => Mathf.Clamp(PlayerPrefs.GetInt(FontKey, 1), 0, FontFonts.Length - 1);
+            get => Mathf.Clamp(PlayerPrefs.GetInt(FontKey, 0), 0, FontFonts.Length - 1);
             set
             {
                 PlayerPrefs.SetInt(FontKey, Mathf.Clamp(value, 0, FontFonts.Length - 1));

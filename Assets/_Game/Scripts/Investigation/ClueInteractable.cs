@@ -51,21 +51,19 @@ namespace InvestigationGame
                 return false;
             }
 
-            if (context.Session.HasClue(clue))
+            if (!context.Session.HasClue(clue))
             {
                 GameObject Player = GameObject.FindWithTag("Player");
                 if (Player != null)
                 {
                     AudioSource audioSource = Player.GetComponent<AudioSource>();
-                    if (audioSource != null)
+                    if (audioSource != null && AudioClueCollect  != null)
                     {
                         AudioSource.PlayClipAtPoint(AudioClueCollect, WorldVisual.position, 1);
                     }
-                        
                 }
             }
-
-        return context.Inspect(this, inspectionText);
+            return context.Inspect(this, inspectionText);
         }
     }
 }
