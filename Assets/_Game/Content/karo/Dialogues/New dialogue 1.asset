@@ -20,4 +20,11 @@ MonoBehaviour:
   requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
-  choices: []
+  choices:
+  - label: Rozumiem.
+    requiredClues: []
+    next: {fileID: 0}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 0

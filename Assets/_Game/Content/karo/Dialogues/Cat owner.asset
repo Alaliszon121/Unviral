@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Cat owner
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Uczennica
-  text: "Tak! Szukam go ju\u017C ponad tydzie\u0144! Widzia\u0142e\u015B go mo\u017Ce?"
+  text: "Tak! Szukam go ju\u017C tydzie\u0144! Widzia\u0142e\u015B go mo\u017Ce?"
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
