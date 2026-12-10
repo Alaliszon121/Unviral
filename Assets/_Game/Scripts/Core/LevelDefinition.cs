@@ -19,6 +19,7 @@ namespace InvestigationGame
         [Header("Cinematics")]
         [SerializeField] private VideoClip introVideo;
         [SerializeField] private VideoClip outroVideo;
+        [SerializeField] private VideoClip endVideo;
         [Tooltip("Optional artwork displayed while the intro video has no decoded frame.")]
         [SerializeField] private Texture2D introFallbackArt;
         [Tooltip("Optional artwork displayed while the outro video has no decoded frame.")]
@@ -28,6 +29,8 @@ namespace InvestigationGame
 
         public VideoClip IntroVideo => introVideo;
         public VideoClip OutroVideo => outroVideo;
+        
+        public VideoClip EndVideo => endVideo;
 
         [Header("Teacher")]
         [SerializeField] private string teacherDescription = "Pomocny tekst dla nauczyciela.";
