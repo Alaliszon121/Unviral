@@ -16,10 +16,11 @@ MonoBehaviour:
   apartmentScenePath: Assets/_Game/Content/karo/Scenes/Apartment.unity
   crimeScenePath: Assets/_Game/Content/karo/Scenes/CrimeScene.unity
   minimumClues: 1
-  introVideo: {fileID: 0}
+  introVideo: {fileID: 32900000, guid: f2ceda44d0dd9ad47a3a45511130b307, type: 3}
   outroVideo: {fileID: 0}
   introFallbackArt: {fileID: 0}
   outroFallbackArt: {fileID: 0}
+  teacherDescription: Pomocny tekst dla nauczyciela.
   friendConversation: {fileID: 11400000, guid: feda152eb9f77c145bbf20011495057f, type: 2}
   fallbackFriendSpeaker: Friend
   fallbackFriendText: What did you discover?
