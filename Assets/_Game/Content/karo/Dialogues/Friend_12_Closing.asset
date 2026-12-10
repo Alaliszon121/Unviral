@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Friend_12_Closing
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
-  text: "Kurcze, czyli ca\u0142y ten raban o nic? Bez sensu! "
+  avatar: {fileID: -5460549989923037757, guid: 23e66d1a2a6a70940a0470561de401ec, type: 3}
+  text: "Kurcze, czyli ca\u0142y ten raban o nic? Haha, bez sensu! "
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

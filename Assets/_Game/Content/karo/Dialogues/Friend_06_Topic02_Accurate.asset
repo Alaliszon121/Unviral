@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Friend_06_Topic02_Accurate
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
+  avatar: {fileID: -5460549989923037757, guid: 23e66d1a2a6a70940a0470561de401ec, type: 3}
   text: "Ech, no i trzeba b\u0119dzie wszystko sprawdza\u0107 dwa razy!"
   voice: {fileID: 0}
   advanceMode: 0

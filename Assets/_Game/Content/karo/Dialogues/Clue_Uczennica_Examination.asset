@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Clue_Uczennica_Examination
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Uczennica
+  avatar: {fileID: 1193599108638961286, guid: 8e0855d4d05c7b24dae527dc404b4341, type: 3}
   text: "Cze\u015B\u0107, jestem Ala! Przepraszam, jestem zaj\u0119ta. "
   voice: {fileID: 0}
   advanceMode: 0

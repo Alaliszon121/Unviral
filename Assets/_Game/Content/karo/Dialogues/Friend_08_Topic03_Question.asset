@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Friend_08_Topic03_Question
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
+  avatar: {fileID: -1896072192621890745, guid: f0b480bb2bb9f894d85ae5a77d19b345, type: 3}
   text: "Przecie\u017C widzia\u0142e\u015B te \u015Blady. W czasie obiadu by\u0142o tam jakie\u015B zwierz\u0119."
   voice: {fileID: 0}
   advanceMode: 0
