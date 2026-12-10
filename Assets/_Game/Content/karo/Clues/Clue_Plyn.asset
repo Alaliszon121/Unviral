@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: Plyn
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: 4bb087967d0bf17409a71551aa835736, type: 2}
+  teacherBannerText: "Krok 6\nTutaj mo\u017Cesz popatrzy\u0107 na pojemnik p\u0142ynu do dezynfekcji. Dowodzi on, \u017Ce pani kucharka zachowa\u0142a si\u0119 prawid\u0142owo i zaj\u0119\u0142a si\u0119 zanieczyszczeniem, kt\xF3re wywo\u0142a\u0142a obecno\u015B\u0107 kota w miejscu spo\u017Cywania jedzenia."

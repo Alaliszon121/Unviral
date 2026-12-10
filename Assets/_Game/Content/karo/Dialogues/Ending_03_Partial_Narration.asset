@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Ending_03_Partial_Narration
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Consequences
-  text: "Dzi\u0119ki dok\u0142adnemu zbadaniu sytuacji, na jaw wyszed\u0142 przek\u0142amany przekaz.\n\nUczniowie przeprosili pani\u0105 kuchark\u0119.\n\nSto\u0142\xF3wka wci\u0105\u017C jest pe\u0142na uczni\xF3w."
+  speaker: "Ca\u0142a Prawda"
+  text: "\n\n\nDzi\u0119ki dok\u0142adnemu zbadaniu sytuacji, na jaw wyszed\u0142 przek\u0142amany przekaz.\n\nUczniowie przeprosili pani\u0105 kuchark\u0119.\n\nSto\u0142\xF3wka wci\u0105\u017C jest pe\u0142na uczni\xF3w.\n\n\n\n"
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

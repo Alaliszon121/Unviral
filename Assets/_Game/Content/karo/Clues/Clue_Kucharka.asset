@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: Kucharka
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: 97918a21428e7e74484934af32d4293b, type: 2}
+  teacherBannerText: "Krok 8\nPani kucharka. Je\u015Bli zebrano wszystkie poprzednie wskaz\xF3wki, porozmawianie z ni\u0105 pozwoli na uzyskanie wszystkich kluczowych informacji. Kiedy to zrobisz, mo\u017Cesz wr\xF3ci\u0107 do kamery i przej\u015B\u0107 do fazy debbugingu, wracaj\u0105c do kamery."

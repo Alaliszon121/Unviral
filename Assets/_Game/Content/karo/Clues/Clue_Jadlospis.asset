@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: Jadlospis
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: a11585dbcd330474face00b26212fa92, type: 2}
+  teacherBannerText: "Krok 5\nTutaj mo\u017Cesz dowiedzie\u0107 si\u0119, \u017Ce obiad jest wydawany do 14:00. To wa\u017Cne, bo jest to dow\xF3d, \u017Ce kot by\u0142 na sto\u0142\xF3wce poza godzinami posi\u0142ku."

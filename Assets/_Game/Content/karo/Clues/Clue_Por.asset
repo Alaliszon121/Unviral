@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: Por
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: ad4e1378587ed444aa9a82ad3ac4087b, type: 2}
+  teacherBannerText: "Krok 7 \nTo por, kt\xF3ry by\u0142 cz\u0119\u015Bci\u0105 dzisiejszego obiadu. To jego w\u0142\xF3kna ch\u0142opiec pomyli\u0142 z w\u0142osem - mo\u017Cesz do niego teraz podej\u015B\u0107 i skonfrontowa\u0107 go z tym faktem."
