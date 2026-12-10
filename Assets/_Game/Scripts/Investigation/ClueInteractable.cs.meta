@@ -1,2 +1,16 @@
 fileFormatVersion: 2
 guid: 3246ad494fde7474d9fbfa0a4caf3e56
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - clue: {instanceID: 0}
+  - worldVisualRoot: {instanceID: 0}
+  - inspectionVisual: {instanceID: 0}
+  - teacherBannerAnchor: {instanceID: 0}
+  - audioClueCollect: {fileID: 8300000, guid: 29bde6326b4c34ad8a12da475f79b50a, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

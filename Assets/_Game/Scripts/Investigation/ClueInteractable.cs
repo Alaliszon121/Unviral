@@ -22,6 +22,7 @@ namespace InvestigationGame
         [SerializeField] private Transform teacherBannerAnchor;
         [Tooltip("Extra world-space height above the visual (ignored when an anchor is assigned).")]
         [SerializeField] private float teacherBannerHeight = .2f;
+        [SerializeField] private AudioClip audioClueCollect;
         public Transform TeacherBannerAnchor => teacherBannerAnchor;
         public float TeacherBannerHeight => teacherBannerHeight;
         public ClueDefinition Definition => clue;
@@ -31,7 +32,10 @@ namespace InvestigationGame
             ? worldVisualRoot : transform;
         public Transform InspectionVisual => inspectionVisual != null ? inspectionVisual : WorldVisual;
         public Vector3 InspectionEulerAngles => inspectionEulerAngles;
+        
+        public AudioClip AudioClueCollect => audioClueCollect;
 
+        
         public override string GetPrompt(InteractionContext context)
         {
             if (clue == null)
@@ -47,7 +51,21 @@ namespace InvestigationGame
                 return false;
             }
 
-            return context.Inspect(this, inspectionText);
+            if (context.Session.HasClue(clue))
+            {
+                GameObject Player = GameObject.FindWithTag("Player");
+                if (Player != null)
+                {
+                    AudioSource audioSource = Player.GetComponent<AudioSource>();
+                    if (audioSource != null)
+                    {
+                        AudioSource.PlayClipAtPoint(AudioClueCollect, WorldVisual.position, 1);
+                    }
+                        
+                }
+            }
+
+        return context.Inspect(this, inspectionText);
         }
     }
 }

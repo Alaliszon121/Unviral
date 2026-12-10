@@ -435,7 +435,7 @@ namespace InvestigationGame.Editor
             return Copy(Bind(canvas.gameObject, ("panel", panel.gameObject), ("status", status),
                 ("advance", next.Get<Button>("button")), ("advanceLabel", next.Get<Text>("label")), ("abort", abort.Get<Button>("button"))),
                 ("error", "SETUP ERROR\n{error}"), ("missing", "Video unavailable. Continue to play.\n{error}"),
-                ("loading", "Loading video… · Esc to skip"), ("playing", "Esc to skip"),
+                ("loading", "Loading video… · Esc aby pominąć."), ("playing", "Esc aby pominąć."),
                 ("enter", "Enter crime scene"), ("friend", "Talk to friend"), ("skip", "Skip video"));
         }
 
