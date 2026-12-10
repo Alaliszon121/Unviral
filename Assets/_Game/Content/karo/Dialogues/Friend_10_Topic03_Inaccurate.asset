@@ -12,12 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_10_Topic03_Inaccurate
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example inaccurate response
+  speaker: Kolega
+  text: "Hm, tego faktycznie nie by\u0142o na wideo. Ale kot w kuchni to wci\u0105\u017C mega niehigieniczne!"
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
-  next: {fileID: 11400000, guid: 48d8a1a5ef0d28c4bb4302eb48991a63, type: 2}
-  choices: []
+  next: {fileID: 0}
+  choices:
+  - label: "Masz racj\u0119, ale kot nie wszed\u0142 do kuchni, a ca\u0142a sto\u0142\xF3wka zosta\u0142a zdezynfekwowana."
+    requiredClues:
+    - {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
+    - {fileID: 11400000, guid: e9ff744e9ad80574aa0274fc9a9d9a54, type: 2}
+    - {fileID: 11400000, guid: 87fc063c3cb46d444a927427e638db91, type: 2}
+    next: {fileID: 11400000, guid: 48d8a1a5ef0d28c4bb4302eb48991a63, type: 2}
+    recordsDecision: 1
+    topicId: 
+    choiceId: 
+    accuracy: 1
+  - label: "To prawda. Nie chc\u0119 mie\u0107 k\u0142ak\xF3w w z\u0119bach. "
+    requiredClues: []
+    next: {fileID: 11400000, guid: a1e68af5d5232cf4b943559265c7ec5f, type: 2}
+    recordsDecision: 1
+    topicId: 
+    choiceId: 
+    accuracy: 2

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_03_Topic01_Inaccurate
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example inaccurate response
+  speaker: Kolega
+  text: "W og\xF3le nie dbaj\u0105 o higien\u0119, ju\u017C nigdy nic tam nie zjem!"
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

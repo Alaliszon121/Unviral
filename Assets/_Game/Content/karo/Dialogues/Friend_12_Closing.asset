@@ -12,12 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_12_Closing
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example closing dialogue
+  speaker: Kolega
+  text: "Kurcze, czyli ca\u0142y ten raban o nic? Bez sensu! "
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
-  choices: []
+  choices:
+  - label: "Tak w\u0142a\u015Bnie dzia\u0142a dezinformacja. Mocne s\u0142owa i p\xF3\u0142prawdy!"
+    requiredClues: []
+    next: {fileID: 11400000, guid: 513c42fce5e4723488ef9beb9bccaa7d, type: 2}
+    recordsDecision: 1
+    topicId: 
+    choiceId: 
+    accuracy: 1

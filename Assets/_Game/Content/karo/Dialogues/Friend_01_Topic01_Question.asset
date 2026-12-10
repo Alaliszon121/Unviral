@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_01_Topic01_Question
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example dialogue content 1
+  speaker: Kolega
+  text: Straszne, co?
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
@@ -21,23 +21,24 @@ MonoBehaviour:
   fallback: {fileID: 0}
   next: {fileID: 0}
   choices:
-  - label: Accurate answer
+  - label: "To nie do ko\u0144ca by\u0142a prawda. "
     requiredClues:
-    - {fileID: 11400000, guid: ba69641271db34243b5be079c14f48b9, type: 2}
-    - {fileID: 11400000, guid: f2855b6c369c01e48857910583ffafc6, type: 2}
+    - {fileID: 11400000, guid: c78d55c9bdba2a94ebf01bae388977bb, type: 2}
+    - {fileID: 11400000, guid: e9ff744e9ad80574aa0274fc9a9d9a54, type: 2}
+    - {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
     next: {fileID: 11400000, guid: 52f5e1cdc6301974388b174b255d3d9f, type: 2}
     recordsDecision: 1
     topicId: topic_1
     choiceId: accurate
     accuracy: 1
-  - label: Inaccurate answer
+  - label: 'No, straszne! '
     requiredClues: []
     next: {fileID: 11400000, guid: 553707cd83b98b94eaab8f784ca76d29, type: 2}
     recordsDecision: 1
     topicId: topic_1
     choiceId: inaccurate
     accuracy: 2
-  - label: Uncertain answer
+  - label: Hm, nie wiem, dziwnie to wszystko brzmi.
     requiredClues: []
     next: {fileID: 11400000, guid: b3128064d299516419a49b58b6952799, type: 2}
     recordsDecision: 1
