@@ -5614,7 +5614,7 @@ MonoBehaviour:
   reach: 2.5
   interactionMask:
     serializedVersion: 2
-    m_Bits: 4294967291
+    m_Bits: 51
 --- !u!4 &583341674
 Transform:
   m_ObjectHideFlags: 0
@@ -13380,13 +13380,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1315609677}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.11212484, y: -0.61532974, z: 0.077481315, w: 0.7763981}
-  m_LocalPosition: {x: -6.485, y: 1.357, z: 1.922}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.61, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 583341674}
-  m_LocalEulerAnglesHint: {x: 15.632, y: -76.941, z: -1.052}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!20 &1315609679
 Camera:
   m_ObjectHideFlags: 0
@@ -13704,6 +13704,7 @@ MonoBehaviour:
   clue: {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
   inspectionText: 
   physicalInspection: 0
+  facePlayer: 0
   worldVisualRoot: {fileID: 0}
   inspectionVisual: {fileID: 0}
   inspectionEulerAngles: {x: 0, y: 0, z: 0}
