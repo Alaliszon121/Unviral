@@ -815,7 +815,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: HOLD RIGHT MOUSE BUTTON | DRAG TO ROTATE
+  m_Text: "PRZYTRZYMAJ PPM I PRZECI\u0104GNIJ BY OBR\xD3CI\u0106"
 --- !u!114 &7859560224402153873
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1711,7 +1711,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: '[E] Inspect clue'
+  m_Text: "[E] Sprawd\u017A"
 --- !u!114 &914890025558796591
 MonoBehaviour:
   m_ObjectHideFlags: 0
