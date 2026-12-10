@@ -63,13 +63,13 @@ namespace InvestigationGame
             _layout.Get<Button>("settingsBack").onClick.AddListener(() => ShowSettings(false));
 
             var sliderFontSize = _layout.Get<Slider>("fontSizeSlider");
-            sliderFontSize.minValue = 0;
-            sliderFontSize.maxValue = 2;
-            sliderFontSize.wholeNumbers = true;
+            sliderFontSize.minValue = 0.8f;
+            sliderFontSize.maxValue = 1.2f;
+            sliderFontSize.wholeNumbers = false;
             sliderFontSize.SetValueWithoutNotify(FontScaler.SizeIndex);
             sliderFontSize.onValueChanged.AddListener(value =>
             {
-                FontScaler.SizeIndex = Mathf.RoundToInt(value);
+                FontScaler.SizeIndex = (value);
                 RefreshFontSizeLabel();
             });
             RefreshFontSizeLabel();
@@ -77,13 +77,13 @@ namespace InvestigationGame
             _fontColorLabel = _layout.Get<Text>("fontColorLabel");
             
             var sliderColor = _layout.Get<Slider>("fontColorSlider");
-            sliderColor.minValue = 0;
-            sliderColor.maxValue = 2;
-            sliderColor.wholeNumbers = true;
+            sliderColor.minValue = 0.1f;
+            sliderColor.maxValue = 1.0f;
+            sliderColor.wholeNumbers = false;
             sliderColor.SetValueWithoutNotify(FontScaler.ContrastIndex);
             sliderColor.onValueChanged.AddListener(value =>
             {
-                FontScaler.ContrastIndex = Mathf.RoundToInt(value);
+                FontScaler.ContrastIndex = value;
                 RefreshFontColorLabel();
             });
             RefreshFontColorLabel(); 
@@ -105,19 +105,17 @@ namespace InvestigationGame
 
         private void RefreshFontSizeLabel()
         {
-            string size = FontScaler.SizeIndex switch { 0 => "Small", 2 => "Large", _ => "Medium" };
-            _fontSizeLabel.text = "Font size: " + size;
+            _fontSizeLabel.text = "Rozmiar czcionki: ";
         }
         private void RefreshFontColorLabel()
         {
-            string contrast = FontScaler.ContrastIndex switch { 0 => "Dark", 2 => "Light", _ => "Gray" };
-            _fontColorLabel.text = "Font color: " + contrast;
+            _fontColorLabel.text = "Kontrast czcionki: ";
         }
         
         private void RefreshFontFontLabel()
         {
-            string fontType = FontScaler.FontIndex switch { 0 => "Nienormal", 1 => "Normal"};
-            _fontFontLabel.text = "Font type: " + fontType;
+            string fontType = FontScaler.FontIndex switch { 0 => "Domyślna", _ => "Dyslektyczna"};
+            _fontFontLabel.text = "Typ czcionki: " + fontType;
         }
 
         private void ShowSettings(bool visible)

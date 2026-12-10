@@ -8,45 +8,40 @@ namespace InvestigationGame
     public sealed class FontScaler : MonoBehaviour
     {
         private const string PrefsKey = "FontSize";
-        private static readonly float[] Scales = { .8f, 1f, 1.25f };
 
         private const string ContrastKey = "FontContrast";
-        private static readonly Color Color1 = new Color(1, 1, 1, 1.0f);
-        private static readonly Color Color2 = new Color(1, 1, 1, 0.50f);
-        private static readonly Color Color3 = new Color(1, 1, 1, 0.25f);
-        private static readonly Color[] FontContrasts = { Color3, Color2, Color1 };
-
+        
         private const string FontKey = "FontFont";
         private static Font[] fontFonts;
 
         private static Font[] FontFonts => fontFonts ??= new[]
         {
-            Resources.Load<Font>("Fonts/Audiowide/Audiowide-Regular"),
-            Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf")
+            Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"),
+            Resources.Load<Font>("Fonts/Dyslectic/OpenDyslexic-Regular")
         };
 
         private static event Action Changed;
 
-        [SerializeField, HideInInspector] private int authoredSize;
+        [SerializeField, HideInInspector] private float authoredSize;
         [SerializeField, HideInInspector] private VerticalWrapMode authoredOverflow;
 
-        public static int SizeIndex
+        public static float SizeIndex
         {
-            get => Mathf.Clamp(PlayerPrefs.GetInt(PrefsKey, 1), 0, Scales.Length - 1);
+            get => Mathf.Clamp(PlayerPrefs.GetFloat(PrefsKey), 0.8f, 1.2f);
             set
             {
-                PlayerPrefs.SetInt(PrefsKey, Mathf.Clamp(value, 0, Scales.Length - 1));
+                PlayerPrefs.SetFloat(PrefsKey, Mathf.Clamp(value, 0.8f, 1.2f));
                 PlayerPrefs.Save();
                 Changed?.Invoke();
             }
         }
         
-        public static int ContrastIndex
+        public static float ContrastIndex
         {
-            get => Mathf.Clamp(PlayerPrefs.GetInt(ContrastKey, 1), 0, FontContrasts.Length - 1);
+            get => Mathf.Clamp(PlayerPrefs.GetFloat(ContrastKey),  0.1f, 1);
             set
             {
-                PlayerPrefs.SetInt(ContrastKey, Mathf.Clamp(value, 0, FontContrasts.Length - 1));
+                PlayerPrefs.SetFloat(ContrastKey, Mathf.Clamp(value, 0.1f, 1));
                 PlayerPrefs.Save();
                 Changed?.Invoke();
             }
@@ -88,11 +83,10 @@ namespace InvestigationGame
                 text.text = text.text.TrimEnd();
             }
 
-            var scale = Scales[SizeIndex];
-            text.fontSize = Mathf.RoundToInt(authoredSize * scale);
-            text.verticalOverflow = scale > 1f ? VerticalWrapMode.Overflow : authoredOverflow;
+            text.fontSize = Mathf.RoundToInt(authoredSize * SizeIndex);
+            text.verticalOverflow = SizeIndex > 1f ? VerticalWrapMode.Overflow : authoredOverflow;
             
-            text.color = FontContrasts[ContrastIndex];
+            text.color = new Color(1.0f, 1.0f, 1.0f, ContrastIndex);
             text.font = FontFonts[FontIndex];
         }
     }
