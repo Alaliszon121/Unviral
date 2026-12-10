@@ -136,7 +136,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 1.0029067, y: 2.0248804, z: 0.08707854}
   m_Center: {x: 0.50145334, y: 1.0079007, z: 0.000000949949}
@@ -13071,7 +13071,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 1.0029067, y: 2.0248804, z: 0.08707854}
   m_Center: {x: 0.50145334, y: 1.0079007, z: 0.000000949949}
@@ -15848,7 +15848,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 1.2094182, y: 2.139203, z: 0.27692538}
   m_Center: {x: -0.00000029802322, y: 1.0696015, z: 0}
@@ -16045,8 +16045,8 @@ Transform:
   m_GameObject: {fileID: 1540183931}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.42, y: 0.869, z: 8.023}
-  m_LocalScale: {x: 2.06492, y: 2.7594, z: 0.3}
+  m_LocalPosition: {x: 1.42, y: 0.869, z: 7.985}
+  m_LocalScale: {x: 1.9921108, y: 2.6476443, z: 0.34425002}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 427515477}
@@ -19280,7 +19280,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6368568715046584683, guid: 98e5581795016a84d87957750b7fa65e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.7559998
+      value: 2.718
       objectReference: {fileID: 0}
     - target: {fileID: 6465327769268845231, guid: 98e5581795016a84d87957750b7fa65e, type: 3}
       propertyPath: m_LocalScale.x
@@ -19780,7 +19780,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9133536948574243969, guid: 98e5581795016a84d87957750b7fa65e, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.756
+      value: 2.718
       objectReference: {fileID: 0}
     - target: {fileID: 9154288413284826050, guid: 98e5581795016a84d87957750b7fa65e, type: 3}
       propertyPath: m_LocalScale.x
