@@ -36,7 +36,7 @@ namespace InvestigationGame
         {
             if (clue == null)
                 return "Unconfigured evidence";
-            return (context.Session.HasClue(clue) ? "Re-examine " : "Inspect ") + clue.DisplayName;
+            return (context.Session.HasClue(clue) ? "Sprawdź ponownie " : "Sprawdź ") + clue.DisplayName;
         }
 
         public override bool TryInteract(InteractionContext context)
