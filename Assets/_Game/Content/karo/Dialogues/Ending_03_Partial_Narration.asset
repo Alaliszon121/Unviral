@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Ending_03_Partial_Narration
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Consequences
-  text: Example partial ending dialogue
+  text: "Dzi\u0119ki dok\u0142adnemu zbadaniu sytuacji, na jaw wyszed\u0142 przek\u0142amany przekaz.\n\nUczniowie przeprosili pani\u0105 kuchark\u0119.\n\nSto\u0142\xF3wka wci\u0105\u017C jest pe\u0142na uczni\xF3w."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

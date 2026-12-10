@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Ending_02_Accurate_Narration
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Consequences
-  text: Example accurate ending dialogue
+  text: "Wideo wywo\u0142a\u0142o spore zamieszanie. \n\nTy i tw\xF3j kolega pozostali\u015Bce sceptyczni. Cho\u0107 nie wiecie, co dok\u0142adnie si\u0119 wydarzy\u0142o, sensacyjno\u015B\u0107 przekazu wzbudzi\u0142a wasze podejrzenia.\n\nCz\u0119\u015B\u0107 uczni\xF3w wci\u0105\u017C omija sto\u0142\xF3wk\u0119. "
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
