@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: New dialogue 5
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
   speaker: Kolega
+  avatar: {fileID: 9204580658708987155, guid: 890b5aec6c6ac7a4a90f123fe47b1cb4, type: 3}
   text: "Hm, dlaczego tak s\u0105dzisz?"
   voice: {fileID: 0}
   advanceMode: 0

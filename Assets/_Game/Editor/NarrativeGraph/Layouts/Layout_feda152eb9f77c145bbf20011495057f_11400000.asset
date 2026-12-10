@@ -27,7 +27,7 @@ MonoBehaviour:
   - node: {fileID: 11400000, guid: 5a542813de409bc48ba90b9fef1c5127, type: 2}
     position: {x: 813.46234, y: -20.6666}
   - node: {fileID: 11400000, guid: bd292c588edb9924a8bc95ff9a6716cb, type: 2}
-    position: {x: 1581.4608, y: 102.231804}
+    position: {x: 1577.1234, y: 102.231804}
   - node: {fileID: 11400000, guid: 513c42fce5e4723488ef9beb9bccaa7d, type: 2}
     position: {x: 3007.7246, y: 159.99147}
   - node: {fileID: 11400000, guid: 2811df214348fd84da62a4d75e3dd096, type: 2}
