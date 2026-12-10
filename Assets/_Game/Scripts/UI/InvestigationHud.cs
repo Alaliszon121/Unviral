@@ -22,6 +22,7 @@ namespace InvestigationGame
         private GameObject _pause;
         private GameObject _settings;
         private Text _fontSizeLabel;
+        private Text _fontColorLabel;
         private float _feedbackUntil;
 
         public void Initialize(LevelSession session, Action resume, Action abort)
@@ -60,23 +61,42 @@ namespace InvestigationGame
             _layout.Get<Button>("settings").onClick.AddListener(() => ShowSettings(true));
             _layout.Get<Button>("settingsBack").onClick.AddListener(() => ShowSettings(false));
 
-            var slider = _layout.Get<Slider>("fontSizeSlider");
-            slider.minValue = 0;
-            slider.maxValue = 2;
-            slider.wholeNumbers = true;
-            slider.SetValueWithoutNotify(FontScaler.SizeIndex);
-            slider.onValueChanged.AddListener(value =>
+            var sliderFont = _layout.Get<Slider>("fontSizeSlider");
+            sliderFont.minValue = 0;
+            sliderFont.maxValue = 2;
+            sliderFont.wholeNumbers = true;
+            sliderFont.SetValueWithoutNotify(FontScaler.SizeIndex);
+            sliderFont.onValueChanged.AddListener(value =>
             {
                 FontScaler.SizeIndex = Mathf.RoundToInt(value);
                 RefreshFontSizeLabel();
             });
             RefreshFontSizeLabel();
+            
+            _fontColorLabel = _layout.Get<Text>("fontColorLabel");
+            
+            var sliderColor = _layout.Get<Slider>("fontColorSlider");
+            sliderColor.minValue = 0;
+            sliderColor.maxValue = 2;
+            sliderColor.wholeNumbers = true;
+            sliderColor.SetValueWithoutNotify(FontScaler.ColorIndex);
+            sliderColor.onValueChanged.AddListener(value =>
+            {
+                FontScaler.ColorIndex = Mathf.RoundToInt(value);
+                RefreshFontColorLabel();
+            });
+            RefreshFontColorLabel();
         }
 
         private void RefreshFontSizeLabel()
         {
             string size = FontScaler.SizeIndex switch { 0 => "Small", 2 => "Large", _ => "Medium" };
             _fontSizeLabel.text = "Font size: " + size;
+        }
+        private void RefreshFontColorLabel()
+        {
+            string size = FontScaler.ColorIndex switch { 0 => "Dark", 2 => "Light", _ => "Gray" };
+            _fontColorLabel.text = "Font color: " + size;
         }
 
         private void ShowSettings(bool visible)

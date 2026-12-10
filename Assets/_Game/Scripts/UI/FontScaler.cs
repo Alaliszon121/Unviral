@@ -10,6 +10,12 @@ namespace InvestigationGame
     {
         private const string PrefsKey = "FontSize";
         private static readonly float[] Scales = { .8f, 1f, 1.25f };
+        
+        private const string ColorsKey = "FontColor";
+        private static readonly Color Color1 = new Color(1, 1, 1, 1.0f);
+        private static readonly Color Color2 = new Color(1, 1, 1, 0.50f);
+        private static readonly Color Color3 = new Color(1, 1, 1, 0.25f);
+        private static readonly Color[] FontColors = { Color3, Color2, Color1};
         private static event Action Changed;
 
         [SerializeField, HideInInspector] private int authoredSize;
@@ -26,6 +32,17 @@ namespace InvestigationGame
                 Changed?.Invoke();
             }
         }
+        
+        public static int ColorIndex
+        {
+            get => Mathf.Clamp(PlayerPrefs.GetInt(ColorsKey, 1), 0, FontColors.Length - 1);
+            set
+            {
+                PlayerPrefs.SetInt(ColorsKey, Mathf.Clamp(value, 0, FontColors.Length - 1));
+                PlayerPrefs.Save();
+                Changed?.Invoke();
+            }
+        }
 
         public static void Attach(GameObject root)
         {
@@ -33,7 +50,7 @@ namespace InvestigationGame
                 if (!text.TryGetComponent<FontScaler>(out _))
                     text.gameObject.AddComponent<FontScaler>();
         }
-
+        
         private void OnEnable()
         {
             Changed += Apply;
@@ -55,6 +72,10 @@ namespace InvestigationGame
             float scale = Scales[SizeIndex];
             text.fontSize = Mathf.RoundToInt(authoredSize * scale);
             text.verticalOverflow = scale > 1f ? VerticalWrapMode.Overflow : authoredOverflow;
+            
+            Color color = FontColors[ColorIndex];
+            
+            text.color = color;
         }
     }
 }
