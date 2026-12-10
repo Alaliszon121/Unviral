@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51683d4ea45b2f147be28bd984224eca, type: 3}
   m_Name: karo
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.LevelDefinition
-  displayName: "Sto\u0142\xF3wka"
+  displayName: "Poziom przyk\u0142adowy - STO\u0141\xD3WKA"
   apartmentScenePath: Assets/_Game/Content/karo/Scenes/Apartment.unity
   crimeScenePath: Assets/_Game/Content/karo/Scenes/CrimeScene.unity
   minimumClues: 1
