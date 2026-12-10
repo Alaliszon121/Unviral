@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: Filming slate
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: 098002a991aceae47a6b60e8fa2965a1, type: 2}
+  teacherBannerText: "Bardzo profesjonalne info na temat tej wskaz\xF3wki"

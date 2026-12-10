@@ -10,6 +10,8 @@ namespace InvestigationGame
         [SerializeField] private PlayerInteractor interactor;
         [SerializeField] private InvestigationHud hud;
         [SerializeField] private InspectionPresenter inspection;
+        [Tooltip("Optional scene-specific world-space teacher hint layout.")]
+        [SerializeField] private UiLayout teacherBannerPrefab;
 
         private LevelDirector _director;
         private bool _inspecting;
@@ -44,6 +46,16 @@ namespace InvestigationGame
             inspection.Initialize(interactor.ViewCamera, director.Input);
             hud.Initialize(Session, () => TryResume(), () => director.TryAbortToMenu());
             interactor.Initialize(director.Input, context, hud);
+            if (TeacherClueBanner.ShowHints)
+            {
+                foreach (var root in gameObject.scene.GetRootGameObjects())
+                    foreach (var clue in root.GetComponentsInChildren<ClueInteractable>(true))
+                        if (clue.Definition != null)
+                        {
+                            var layout = UiLayout.Spawn(transform, teacherBannerPrefab, "TeacherClueBanner");
+                            layout.gameObject.AddComponent<TeacherClueBanner>().Initialize(clue, interactor.ViewCamera, layout);
+                        }
+            }
             _director.Changed += RefreshVisibility;
             RefreshVisibility();
         }

@@ -15,6 +15,7 @@ namespace InvestigationGame
         private readonly List<Button> _buttons = new();
         private UiLayout _layout;
         private Text _status;
+        private Toggle _teacherMode;
 
         private void Start()
         {
@@ -27,6 +28,22 @@ namespace InvestigationGame
             {
                 _status.text = _layout.Message("missingMenu");
                 return;
+            }
+            foreach (var slot in _layout.slots)
+                if (slot != null && slot.key == "teacherMode" && slot.target is Toggle toggle && toggle != null)
+                {
+                    _teacherMode = toggle;
+                    break;
+                }
+            if (_teacherMode != null)
+            {
+                _teacherMode.SetIsOnWithoutNotify(TeacherClueBanner.ShowHints);
+                _teacherMode.onValueChanged.AddListener(value => { if (!menu.IsBusy) TeacherClueBanner.ShowHints = value; });
+            }
+            else
+            {
+                TeacherClueBanner.ShowHints = false;
+                Debug.LogWarning("Custom MainMenu layout has no teacherMode Toggle binding. Teacher mode is unavailable on this layout.", this);
             }
             var list = _layout.Get<RectTransform>("cases");
             foreach (var level in menu.Levels)
@@ -48,6 +65,7 @@ namespace InvestigationGame
         {
             _status.text = menu.Error ?? _layout.Message(menu.IsBusy ? "loading" : "ready");
             foreach (var button in _buttons) button.interactable = !menu.IsBusy;
+            if (_teacherMode != null) _teacherMode.interactable = !menu.IsBusy;
         }
 
         private void OnDestroy()

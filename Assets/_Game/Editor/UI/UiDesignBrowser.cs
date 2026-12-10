@@ -35,6 +35,7 @@ namespace InvestigationGame.Editor
                 EditorGUILayout.LabelField("Reusable components", EditorStyles.boldLabel);
                 DrawLayout("SharedButton", "Shared button", "Inherited button appearance");
                 DrawLayout("InventoryRow", "Inventory row", "Item icon and name");
+                DrawLayout("TeacherClueBanner", "Teacher clue banner", "World-space background and hint text");
 
                 EditorGUILayout.Space(8);
                 if (EditableUiSetup.HasMissing())

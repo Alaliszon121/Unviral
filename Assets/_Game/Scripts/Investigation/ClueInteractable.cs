@@ -16,6 +16,13 @@ namespace InvestigationGame
         [Tooltip("Starting orientation relative to the player's camera.")]
         [SerializeField] private Vector3 inspectionEulerAngles;
 
+        [Header("Teacher banner placement")]
+        [Tooltip("Optional exact position for the teacher banner. If empty, it sits above the world visual.")]
+        [SerializeField] private Transform teacherBannerAnchor;
+        [Tooltip("Extra world-space height above the visual (ignored when an anchor is assigned).")]
+        [SerializeField] private float teacherBannerHeight = .2f;
+        public Transform TeacherBannerAnchor => teacherBannerAnchor;
+        public float TeacherBannerHeight => teacherBannerHeight;
         public ClueDefinition Definition => clue;
         public bool PhysicalInspection => physicalInspection;
         public Transform WorldVisual => worldVisualRoot != null && worldVisualRoot.IsChildOf(transform)

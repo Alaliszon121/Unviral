@@ -19,7 +19,7 @@ namespace InvestigationGame.Editor
         public static readonly string[] PrefabNames =
         {
             "SharedButton", "InventoryRow", "MainMenu", "Dialogue", "InvestigationHUD",
-            "CinematicControls", "CinematicOverlay"
+            "CinematicControls", "CinematicOverlay", "TeacherClueBanner"
         };
 
         public static bool HasMissing()
@@ -61,6 +61,7 @@ namespace InvestigationGame.Editor
             SaveMissing("InvestigationHUD", BuildHud);
             SaveMissing("CinematicControls", BuildControls);
             SaveMissing("CinematicOverlay", BuildOverlay);
+            SaveMissing("TeacherClueBanner", BuildTeacherBanner);
             ValidateAssets();
             Debug.Log("Editable UI ready: " + Folder + ". Existing prefabs were preserved.");
         }
@@ -99,8 +100,15 @@ namespace InvestigationGame.Editor
 
             var menu = Load("MainMenu");
             menu.Get<Text>("status"); menu.Get<RectTransform>("cases"); menu.Get<Button>("quit");
+            menu.Get<Toggle>("teacherMode");
             ButtonBindings(menu.Get<UiLayout>("caseTemplate"));
             Messages(menu, "missingMenu", "loading", "ready");
+
+            var banner = Load("TeacherClueBanner");
+            banner.Get<Text>("hint");
+            var bannerCanvas = banner.GetComponent<Canvas>();
+            if (bannerCanvas == null || bannerCanvas.renderMode != RenderMode.WorldSpace)
+                throw new InvalidOperationException("TeacherClueBanner needs a world-space Canvas.");
 
             var dialogue = Load("Dialogue");
             dialogue.Get<Text>("speaker"); dialogue.Get<Text>("line"); dialogue.Get<Text>("hint");
@@ -280,13 +288,65 @@ namespace InvestigationGame.Editor
             var panel = Panel(canvas, "Menu panel", Vector2.one * .5f, Vector2.one * .5f, Vector2.zero, 550);
             Label(panel, "Title", "UNVIRAL", 36);
             Label(panel, "Subtitle", "Investigate the story. Decide what to share.", 20);
+            var teacherToggle = BuildTeacherToggle(panel);
             var list = Stack(panel, "Case list");
             var row = MakeButton(list, "Case button example", "Example case");
             var quit = MakeButton(panel, "Quit", "Quit game");
             var status = Label(panel, "Status", "Choose a case.", 17);
             return Copy(Bind(canvas.gameObject, ("status", status), ("cases", list), ("caseTemplate", row),
-                ("quit", quit.Get<Button>("button"))),
+                ("quit", quit.Get<Button>("button")), ("teacherMode", teacherToggle)),
                 ("missingMenu", "Missing LevelMenuController reference."), ("loading", "Loading..."), ("ready", "Choose a case."));
+        }
+
+        private static Toggle BuildTeacherToggle(Transform parent)
+        {
+            var root = Rect(parent, "Teacher mode");
+            root.gameObject.AddComponent<LayoutElement>().minHeight = 46;
+            var background = root.gameObject.AddComponent<Image>();
+            background.color = new Color(.12f, .14f, .17f);
+            var box = Rect(root, "Checkbox");
+            Anchor(box, new Vector2(0, .5f), Vector2.one * .5f, new Vector2(30, 0), new Vector2(30, 30));
+            var square = box.gameObject.AddComponent<Image>();
+            square.color = new Color(.65f, .69f, .74f);
+            square.raycastTarget = false;
+            var check = Rect(box, "Checkmark");
+            Anchor(check, Vector2.one * .5f, Vector2.one * .5f, Vector2.zero, Vector2.one * 20);
+            var mark = check.gameObject.AddComponent<Image>();
+            mark.color = new Color(.12f, .72f, .44f);
+            mark.raycastTarget = false;
+            var label = Label(root, "Label", "Tryb nauczyciela", 24);
+            Stretch(label.rectTransform);
+            label.rectTransform.offsetMin = new Vector2(56, 2);
+            label.rectTransform.offsetMax = new Vector2(-10, -2);
+            var toggle = root.gameObject.AddComponent<Toggle>();
+            toggle.targetGraphic = square;
+            toggle.graphic = mark;
+            toggle.SetIsOnWithoutNotify(false);
+            return toggle;
+        }
+
+        private static UiLayout BuildTeacherBanner()
+        {
+            var root = new GameObject("TeacherClueBanner", typeof(RectTransform), typeof(Canvas));
+            var rect = (RectTransform)root.transform;
+            rect.sizeDelta = new Vector2(300, 90);
+            rect.pivot = new Vector2(.5f, 0);
+            rect.localScale = Vector3.one * .003f;
+            root.GetComponent<Canvas>().renderMode = RenderMode.WorldSpace;
+            var bg = root.AddComponent<Image>();
+            bg.color = new Color(.045f, .06f, .085f, .9f);
+            bg.raycastTarget = false;
+            var label = Label(rect, "Hint text", "Clue hint", 24);
+            var font = AssetDatabase.LoadAssetAtPath<Font>("Assets/_Game/Fonts/Mouse_Memoirs/MouseMemoirs-Regular.ttf");
+            if (font != null) label.font = font;
+            Stretch(label.rectTransform);
+            label.rectTransform.offsetMin = new Vector2(10, 6);
+            label.rectTransform.offsetMax = new Vector2(-10, -6);
+            label.alignment = TextAnchor.MiddleCenter;
+            label.resizeTextForBestFit = true;
+            label.resizeTextMinSize = 10;
+            label.resizeTextMaxSize = 24;
+            return Bind(root, ("hint", label));
         }
 
         private static UiLayout BuildDialogue()
