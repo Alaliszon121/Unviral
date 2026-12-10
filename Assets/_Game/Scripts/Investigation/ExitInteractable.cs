@@ -4,14 +4,14 @@ namespace InvestigationGame
     {
         public override string GetPrompt(InteractionContext context) =>
             context.Session.CanLeaveInvestigation
-                ? "Leave crime scene"
-                : $"Exit locked — evidence {context.Session.QualifiedClueCount}/{context.Session.MinimumClues}";
+                ? "Wyciągnij wnioski"
+                : $"Wyjście zablokowane — dowody: {context.Session.QualifiedClueCount}/{context.Session.MinimumClues}";
 
         public override bool TryInteract(InteractionContext context)
         {
             if (!context.Session.CanLeaveInvestigation)
             {
-                context.Notify("Find more qualifying evidence before leaving.");
+                context.Notify("Znajdź więcej wskazówek przed opuszczeniem.");
                 return false;
             }
             return context.RequestExit();
