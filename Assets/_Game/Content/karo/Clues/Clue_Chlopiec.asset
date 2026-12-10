@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6d761d80f21ee04bbea204861170317, type: 3}
+  m_Name: Clue_Chlopiec
+  m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.ClueDefinition
+  displayName: Chlopiec
+  countsTowardExit: 1
+  dialogue: {fileID: 11400000, guid: 2211c16e54376d645b49ca719ddd42c9, type: 2}
+  teacherBannerText: "Krok 4 \nCh\u0142opiec opowie ci o w\u0142osie w swojej zupie. Cz\u0119\u015B\u0107 informacji zawarta w wiralowym wideo zdaje si\u0119 prawdziwa, ale oka\u017Ce si\u0119 fa\u0142szywa po konfrontacji z faktami."

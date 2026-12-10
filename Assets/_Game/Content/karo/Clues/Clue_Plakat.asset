@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: Plakat
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: ac51ac72460f160449dc219962ba166c, type: 2}
+  teacherBannerText: "Krok 3\nTutaj mo\u017Cesz uzyska\u0107 wi\u0119cej informacji na temat zaginionego kota. Po przeczytaniu, wr\xF3\u0107 do uczennicy, kt\xF3ra jest w\u0142a\u015Bcicielk\u0105 kota."

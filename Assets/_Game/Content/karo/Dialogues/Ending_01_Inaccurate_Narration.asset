@@ -12,12 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Ending_01_Inaccurate_Narration
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Consequences
-  text: Example inaccurate ending dialogue
+  speaker: Nieuchwytna Prawda
+  text: "\n\n\nWideo o ska\u017Ceniu w szkolnej sto\u0142\xF3wce rozesz\u0142o si\u0119 szerokim echem.\n\nUczniowie przestali tam przychodzi\u0107, a dyrekcja, pod naporem w\u015Bciek\u0142ych rodzic\xF3w, zwolni\u0142a pani\u0105 kuchark\u0119.\n\nDezinformacja zadzia\u0142a\u0142a.\n\n\n"
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
   next: {fileID: 0}
-  choices: []
+  choices:
+  - label: 
+    requiredClues: []
+    next: {fileID: 0}
+    recordsDecision: 0
+    topicId: 
+    choiceId: 
+    accuracy: 2

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_08_Topic03_Question
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example dialogue content 3
+  speaker: Kolega
+  text: "Przecie\u017C widzia\u0142e\u015B te \u015Blady. W czasie obiadu by\u0142o tam jakie\u015B zwierz\u0119."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
@@ -21,21 +21,24 @@ MonoBehaviour:
   fallback: {fileID: 0}
   next: {fileID: 0}
   choices:
-  - label: Accurate answer
+  - label: "Kurcze, chyba masz racj\u0119."
     requiredClues: []
     next: {fileID: 11400000, guid: a1e68af5d5232cf4b943559265c7ec5f, type: 2}
+    recordsDecision: 1
+    topicId: ending_inaccurate
+    choiceId: ending_inaccurate
+    accuracy: 2
+  - label: "Nie w czasie obiadu, tylko po nim. Obiad sko\u0144czy\u0142 si\u0119 o 14:00"
+    requiredClues:
+    - {fileID: 11400000, guid: 87fc063c3cb46d444a927427e638db91, type: 2}
+    - {fileID: 11400000, guid: 6855f209759e4cf4393ea1c6c93729e9, type: 2}
+    - {fileID: 11400000, guid: c78d55c9bdba2a94ebf01bae388977bb, type: 2}
+    next: {fileID: 11400000, guid: d5859dcfa3f3f8e4e885ce4410f5d5a1, type: 2}
     recordsDecision: 1
     topicId: topic_3
     choiceId: accurate
     accuracy: 1
-  - label: Inaccurate answer
-    requiredClues: []
-    next: {fileID: 11400000, guid: d5859dcfa3f3f8e4e885ce4410f5d5a1, type: 2}
-    recordsDecision: 1
-    topicId: topic_3
-    choiceId: inaccurate
-    accuracy: 2
-  - label: Uncertain answer
+  - label: "Hm, nie wiem, ale wydaje si\u0119 to zbyt sensacyjne. "
     requiredClues: []
     next: {fileID: 11400000, guid: 7864a772291bbb94ba01feebbcaaefe3, type: 2}
     recordsDecision: 1

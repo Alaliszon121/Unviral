@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_00_Introduction
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example introductory dialogue
+  speaker: Kolega
+  text: "Widzia\u0142e\u015B? Sto\u0142\xF3wka jest ska\u017Cona! M\xF3wi\u0105, \u017Ce mo\u017Cemy si\u0119 wszyscy pochorowa\u0107."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

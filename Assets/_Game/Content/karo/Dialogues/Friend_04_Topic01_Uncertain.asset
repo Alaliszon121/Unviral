@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_04_Topic01_Uncertain
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example uncertain response
+  speaker: Kolega
+  text: "Co masz na my\u015Bli?"
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2

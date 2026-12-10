@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: Uczennica
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: dde0d1e683600d94db8add29310bc397, type: 2}
+  teacherBannerText: "Krok 2\nMo\u017Cesz porozmawia\u0107 z uczennic\u0105. Po zobaczeniu plakatu z Kroku 3 mo\u017Cesz do niej wr\xF3ci\u0107 i uzyska\u0107 wi\u0119cej informacji."

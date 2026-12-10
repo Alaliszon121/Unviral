@@ -15,3 +15,4 @@ MonoBehaviour:
   displayName: "Kocie \u0142apki"
   countsTowardExit: 1
   dialogue: {fileID: 11400000, guid: aba10a4e3dea0f548aeea06f79d5cbc6, type: 2}
+  teacherBannerText: "Krok 1\nTutaj dowiesz si\u0119 o kocie - sprawcy zamieszania. Faktycznie wpad\u0142 on na sto\u0142\xF3wk\u0119."

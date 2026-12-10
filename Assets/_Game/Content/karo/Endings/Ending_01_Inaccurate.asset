@@ -17,6 +17,6 @@ MonoBehaviour:
   requiredClues: []
   forbiddenClues: []
   requiredDecisions:
-  - topicId: topic_3
+  - topicId: ending_inaccurate
     accuracy: 2
-    choiceId: 
+    choiceId: ending_inaccurate

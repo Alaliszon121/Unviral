@@ -12,12 +12,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aedd5cd809c26f478cb6b291d4ef196, type: 3}
   m_Name: Friend_11_Topic03_Uncertain
   m_EditorClassIdentifier: InvestigationGame.Runtime::InvestigationGame.DialogueNode
-  speaker: Friend
-  text: Example uncertain response
+  speaker: Kolega
+  text: "To nie zawsze znaczy, \u017Ce nie by\u0142a to prawda."
   voice: {fileID: 0}
   advanceMode: 0
   noVoiceDelay: 2
   requiredClues: []
   fallback: {fileID: 0}
-  next: {fileID: 11400000, guid: 48d8a1a5ef0d28c4bb4302eb48991a63, type: 2}
-  choices: []
+  next: {fileID: 0}
+  choices:
+  - label: "Hm, najlepiej zrobimy, je\u015Bli spr\xF3bujemy dowiedzie\u0107 si\u0119 wi\u0119cej."
+    requiredClues: []
+    next: {fileID: 11400000, guid: db58f2488d060e1459880bebc6fdf65f, type: 2}
+    recordsDecision: 1
+    topicId: ending_uncertain
+    choiceId: ending_uncertain
+    accuracy: 0
+  - label: "Masz racj\u0119. No i wideo nie mo\u017Ce k\u0142ama\u0107."
+    requiredClues: []
+    next: {fileID: 11400000, guid: a1e68af5d5232cf4b943559265c7ec5f, type: 2}
+    recordsDecision: 1
+    topicId: ending_inaccurate
+    choiceId: ending_inaccurate
+    accuracy: 2

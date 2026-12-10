@@ -19,6 +19,6 @@ MonoBehaviour:
   - node: {fileID: 0}
     position: {x: 340, y: 0}
   - node: {fileID: 11400000, guid: 805c872e2b299bb478e97fefd1f36a76, type: 2}
-    position: {x: 340, y: 1.1573913}
+    position: {x: 354.78265, y: 35.070427}
   - node: {fileID: 11400000, guid: 8314e80c7cb96e24cba3844fd912b8dd, type: 2}
     position: {x: 680, y: 0}
